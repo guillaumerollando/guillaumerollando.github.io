@@ -10,7 +10,7 @@ autre_langue_nom: Français
 
 # Universal TV Cast Terms of Use
 
-<p class="maj">Last updated: November 30, 2026</p>
+<p class="maj">Last updated: December 3, 2026</p>
 
 These terms apply to the **Universal TV Cast** app, published by **{{ site.editeur }}** ({{ site.pays }}; [{{ site.contact }}](mailto:{{ site.contact }})). By installing the app, you accept them.
 
@@ -26,7 +26,7 @@ The app is **independent**: it is not affiliated with or endorsed by TV manufact
 
 ## 3. Supporter pack
 
-- It is an optional **one-time purchase**, with no subscription. It adds style touches (including Ambiance mode) and helps the studio keep going.
+- It is an optional **one-time purchase**, with no subscription. It unlocks customizing Ambiance mode (your photos, your radio or music, your visualizers, your saved ambiances) and style touches, and helps the studio keep going. Ambiance mode itself, with its ready-made ideas, stays free.
 - It is tied to your **Google Play account**: the app finds it again on its own after a reinstall or on a new phone with the same account.
 - Payment and any refunds are handled by Google Play, under its [refund policy](https://support.google.com/googleplay/answer/2479637).
 - Under EU law, by starting the purchase you ask for the benefit to apply immediately and acknowledge that you lose your 14-day right of withdrawal once the purchase is made.

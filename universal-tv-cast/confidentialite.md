@@ -10,7 +10,7 @@ autre_langue_nom: English
 
 # Politique de confidentialité de Universal TV Cast
 
-<p class="maj">Dernière mise à jour : 30 novembre 2026</p>
+<p class="maj">Dernière mise à jour : 3 décembre 2026</p>
 
 Universal TV Cast est une appli Android éditée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.contact }}](mailto:{{ site.contact }})**. Cette page explique quelles données l'appli utilise, pourquoi, et comment les contrôler.
 
@@ -53,7 +53,8 @@ Pour certaines fonctions, l'appli interroge directement des services publics. El
 | Ton fournisseur IPTV | Tes chaînes et films, si tu as ajouté un abonnement | Tes identifiants, à ton fournisseur seulement |
 | Internet Archive, PeerTube (Sepia Search), Blender Studio, NASA+, chaînes publiques | Films libres et vidéos gratuites et légales | Ta recherche |
 | Wikimedia Commons | Photos du mode Ambiance | Le thème choisi |
-| Radio Browser, Radio France, SomaFM | Radios du mode Ambiance | Le style de musique ou le nom cherché |
+| Radio Browser, et les radios en ligne choisies (Radio France, SomaFM et quelques autres) | Radios du mode Ambiance | Le style de musique ou le nom cherché ; à la radio, rien d’autre que la demande d’écoute |
+| Radio France (annonce publique du direct) | Titre du morceau sur les radios FIP et France Musique | L’identifiant de la radio écoutée |
 
 ## 5. Pack soutien
 

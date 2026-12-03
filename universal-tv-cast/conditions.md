@@ -10,7 +10,7 @@ autre_langue_nom: English
 
 # Conditions d'utilisation de Universal TV Cast
 
-<p class="maj">Dernière mise à jour : 30 novembre 2026</p>
+<p class="maj">Dernière mise à jour : 3 décembre 2026</p>
 
 Ces conditions s'appliquent à l'appli **Universal TV Cast**, éditée par **{{ site.editeur }}** ({{ site.pays }} ; [{{ site.contact }}](mailto:{{ site.contact }})). En installant l'appli, tu les acceptes.
 
@@ -26,7 +26,7 @@ L'appli est **indépendante** : elle n'est ni affiliée, ni approuvée par les f
 
 ## 3. Pack soutien
 
-- C'est un **achat unique**, facultatif, sans abonnement. Il ajoute des touches de style (dont le mode Ambiance) et aide le studio à continuer.
+- C'est un **achat unique**, facultatif, sans abonnement. Il ouvre la personnalisation du mode Ambiance (tes photos, ta radio ou ta musique, tes visualiseurs, tes ambiances gardées) et des touches de style, et aide le studio à continuer. Le mode Ambiance lui-même, avec ses idées toutes faites, reste gratuit.
 - Il est lié à ton **compte Google Play** : l'appli le retrouve toute seule après une réinstallation ou sur un nouveau téléphone avec le même compte.
 - Le paiement et les éventuels remboursements sont gérés par Google Play, selon ses [conditions de remboursement](https://support.google.com/googleplay/answer/2479637?hl=fr).
 - Conformément au droit européen, en lançant l'achat, tu demandes que l'avantage s'applique immédiatement et tu reconnais perdre ton droit de rétractation de 14 jours une fois l'achat effectué.
