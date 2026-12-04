@@ -10,7 +10,7 @@ autre_langue_nom: English
 
 # Politique de confidentialité de Universal TV Cast
 
-<p class="maj">Dernière mise à jour : 3 décembre 2026</p>
+<p class="maj">Dernière mise à jour : 4 décembre 2026</p>
 
 Universal TV Cast est une appli Android éditée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.contact }}](mailto:{{ site.contact }})**. Cette page explique quelles données l'appli utilise, pourquoi, et comment les contrôler.
 
@@ -46,7 +46,8 @@ Pour certaines fonctions, l'appli interroge directement des services publics. El
 
 | Service | Pourquoi | Ce qui est envoyé |
 |---|---|---|
-| Cinemeta et Kitsu (annuaires de Stremio) | Affiches et vrais titres des films de ton réseau | Le titre nettoyé du fichier, jamais le fichier |
+| TMDB (The Movie Database) | Affiches, titres, résumés, notes, saisons et épisodes des films et séries (ceux de ton réseau, les films libres, ceux de tes services), dans ta langue ; les images viennent de ses serveurs | Le titre nettoyé et l'année, et la langue de ton téléphone ; jamais le fichier |
+| Cinemeta et Kitsu (annuaires de Stremio) | Retrouver l'identifiant d'un film, d'un épisode ou d'un animé, pour ses sous-titres et ses génériques | Le titre nettoyé du fichier, jamais le fichier |
 | OpenSubtitles (via Stremio) | Sous-titres | L'identifiant du film ou de l'épisode et la langue |
 | TheIntroDB, AniSkip | Passer les génériques | L'identifiant de l'épisode |
 | iptv-org, epgshare01 | Chaînes gratuites et guide des programmes | Ton pays (pour choisir les listes) |

@@ -10,7 +10,7 @@ autre_langue_nom: Français
 
 # Universal TV Cast Privacy Policy
 
-<p class="maj">Last updated: December 3, 2026</p>
+<p class="maj">Last updated: December 4, 2026</p>
 
 Universal TV Cast is an Android app published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, reachable at **[{{ site.contact }}](mailto:{{ site.contact }})**. This page explains what data the app uses, why, and how you control it.
 
@@ -46,7 +46,8 @@ For some features, the app queries public services directly. It sends them only 
 
 | Service | Why | What is sent |
 |---|---|---|
-| Cinemeta and Kitsu (Stremio catalogs) | Posters and real titles of the films on your network | The cleaned-up file title, never the file |
+| TMDB (The Movie Database) | Posters, titles, synopses, ratings, seasons and episodes of films and series (on your network, free films, your services), in your language; images come from its servers | The cleaned-up title and year, and your phone's language; never the file |
+| Cinemeta and Kitsu (Stremio catalogs) | Finding the ID of a film, episode or anime, for its subtitles and intro skipping | The cleaned-up file title, never the file |
 | OpenSubtitles (via Stremio) | Subtitles | The film or episode ID and the language |
 | TheIntroDB, AniSkip | Skipping intros | The episode ID |
 | iptv-org, epgshare01 | Free channels and TV guide | Your country (to pick the lists) |
