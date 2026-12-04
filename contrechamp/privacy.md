@@ -10,7 +10,7 @@ autre_langue_nom: Français
 
 # Contrechamp Privacy Policy
 
-<p class="maj">Last updated: December 4, 2026</p>
+<p class="maj">Last updated: December 5, 2026</p>
 
 Contrechamp is an app for tracking films and series, with a social network built around reviews, published by **{{ site.editeur }}** ({{ site.pays }}), who can be reached at **[{{ site.contact }}](mailto:{{ site.contact }})**. This page explains what data the app uses, why, and how you can control it.
 
@@ -61,8 +61,7 @@ On Android, if **Universal TV Cast** (another app by {{ site.editeur }}) is inst
 
 ## 6. Where your data is stored
 
-- The database is hosted by **Supabase**, on servers located in **Paris (France)**.
-- The app's server (the API) is hosted by **Render** (Render Services, Inc.). If data passes outside the European Union, this is done under the European Commission's standard contractual clauses.
+- The app's server (the API) and the database are hosted by **Clever Cloud** (Clever Cloud SAS, a French company based in Nantes), on servers located in **France (Paris region)**. Your data stays in France.
 - Connections between the app and our servers are **encrypted** (HTTPS).
 
 These providers act only on our behalf. **We do not sell or rent your data**, and the app contains **no advertising and no analytics or tracking tools**.

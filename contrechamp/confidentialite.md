@@ -10,7 +10,7 @@ autre_langue_nom: English
 
 # Politique de confidentialité de Contrechamp
 
-<p class="maj">Dernière mise à jour : 4 décembre 2026</p>
+<p class="maj">Dernière mise à jour : 5 décembre 2026</p>
 
 Contrechamp est une appli de suivi de films et de séries, avec un réseau social centré sur la critique, éditée par **{{ site.editeur }}** ({{ site.pays }}), joignable à l'adresse **[{{ site.contact }}](mailto:{{ site.contact }})**. Cette page explique quelles données l'appli utilise, pourquoi, et comment les contrôler.
 
@@ -61,8 +61,7 @@ Sur Android, si **Universal TV Cast** (une autre appli de {{ site.editeur }}) es
 
 ## 6. Où sont tes données
 
-- La base de données est hébergée par **Supabase**, sur des serveurs situés à **Paris (France)**.
-- Le serveur de l'appli (l'API) est hébergé par **Render** (Render Services, Inc.). Si des données transitent hors de l'Union européenne, c'est dans le cadre des clauses contractuelles types de la Commission européenne.
+- Le serveur de l'appli (l'API) et la base de données sont hébergés par **Clever Cloud** (Clever Cloud SAS, entreprise française basée à Nantes), sur des serveurs situés en **France (région de Paris)**. Tes données restent en France.
 - Les connexions entre l'appli et nos serveurs sont **chiffrées** (HTTPS).
 
 Ces prestataires agissent uniquement pour notre compte. **Nous ne vendons ni ne louons tes données**, et l'appli ne contient **ni publicité, ni outil d'analyse ou de suivi**.
