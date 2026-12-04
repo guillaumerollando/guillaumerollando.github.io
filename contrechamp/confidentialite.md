@@ -10,7 +10,7 @@ autre_langue_nom: English
 
 # Politique de confidentialité de Contrechamp
 
-<p class="maj">Dernière mise à jour : 7 octobre 2026</p>
+<p class="maj">Dernière mise à jour : 4 décembre 2026</p>
 
 Contrechamp est une appli de suivi de films et de séries, avec un réseau social centré sur la critique, éditée par **{{ site.editeur }}** ({{ site.pays }}), joignable à l'adresse **[{{ site.contact }}](mailto:{{ site.contact }})**. Cette page explique quelles données l'appli utilise, pourquoi, et comment les contrôler.
 
@@ -56,6 +56,8 @@ Si tu importes ton historique, l'archive .zip que tu choisis est envoyée à not
 Les informations sur les films et séries viennent de **TMDB** (The Movie Database). Notre serveur les interroge pour toi : TMDB ne reçoit ni ton compte ni ton journal. En revanche, les **affiches et images** sont chargées par ton téléphone directement depuis les serveurs d'images de TMDB, qui voient donc ton adresse IP, comme pour n'importe quel site web.
 
 La rubrique « Où regarder » utilise les données de **JustWatch** fournies par TMDB. Si tu touches un logo de plateforme, la page JustWatch s'ouvre dans ton navigateur et relève alors des règles de JustWatch.
+
+Sur Android, si **Universal TV Cast** (une autre appli de {{ site.editeur }}) est installé, Contrechamp lui demande, **sur ton téléphone**, quels films et séries tu peux y regarder, pour les montrer dans « Où regarder » et « Trouver pour ce soir ». Universal TV Cast ne répond que par des identifiants de films et de séries (sans dire d'où ils viennent), et seulement à Contrechamp. Cette liste reste sur ton téléphone : elle n'est jamais envoyée à nos serveurs.
 
 ## 6. Où sont tes données
 
