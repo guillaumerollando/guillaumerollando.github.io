@@ -10,7 +10,7 @@ autre_langue_nom: English
 
 # Politique de confidentialité de Kipo
 
-<p class="maj">Dernière mise à jour : 4 décembre 2026</p>
+<p class="maj">Dernière mise à jour : 5 décembre 2026</p>
 
 Kipo est une application Android et iOS pour organiser des événements et discuter en groupe, publiée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement est **{{ site.editeur }}**, joignable à **[{{ site.contact }}](mailto:{{ site.contact }})**.
 
@@ -19,7 +19,7 @@ Kipo est une application Android et iOS pour organiser des événements et discu
 ## 1. Les données de ton compte
 
 - **Identité :** adresse e-mail, nom et prénom, photo de profil (facultative). Ton e-mail n'est jamais montré aux autres utilisateurs.
-- **Connexion :** mot de passe (stocké chiffré par notre prestataire d'authentification, jamais en clair) ou identifiant Google / Apple.
+- **Connexion :** mot de passe (stocké haché dans notre base, jamais en clair) ou identifiant Google / Apple ; un code à 6 chiffres envoyé par e-mail confirme ton adresse et sert en cas de mot de passe oublié.
 - **Ta vie dans l'appli :** événements créés ou rejoints, réponses d'invitation, groupes, favoris, personnes rencontrées par QR code, utilisateurs que tu as bloqués, signalements que tu as faits.
 - **Appareil :** jeton de notification (pour t'envoyer les alertes), adresse IP et type d'appareil dans les journaux techniques du serveur.
 
@@ -27,7 +27,7 @@ Kipo est une application Android et iOS pour organiser des événements et discu
 
 - Les messages (texte, vocaux, photos, vidéos) et les **photos des albums d'événement** sont **chiffrés sur ton téléphone** avant l'envoi (AES-256-GCM, clés échangées entre les membres). Nous stockons seulement des données illisibles pour nous.
 - **Les messages sont effacés de nos serveurs au plus tard 7 jours après l'envoi.** Les photos d'un album restent tant que l'événement existe (voir « Combien de temps »). Les messages que tu *enregistres* et les albums que tu gardes en *souvenir* restent uniquement sur ton téléphone.
-- Ta clé de chiffrement privée est sauvegardée dans le coffre de ton téléphone (Google Block Store sur Android, trousseau iCloud sur iPhone), chiffré par Google ou Apple avec le verrouillage de ton écran : ni eux ni nous ne pouvons la lire. Pour un compte e-mail, une copie de secours chiffrée par ton mot de passe est aussi gardée sur nos serveurs. Si ta clé est perdue, les téléphones des autres membres te renvoient automatiquement les clés des conversations que vous partagez.
+- Ta clé de chiffrement privée est sauvegardée dans le coffre de ton téléphone (Google Block Store sur Android, trousseau iCloud sur iPhone), chiffré par Google ou Apple avec le verrouillage de ton écran : ni eux ni nous ne pouvons la lire. Pour un compte e-mail, une copie de secours chiffrée par ton mot de passe est aussi gardée sur nos serveurs (nous ne pouvons pas la lire). Si ta clé est perdue, les téléphones des autres membres te renvoient automatiquement les clés des conversations que vous partagez.
 - Les sauvegardes automatiques Android sont désactivées pour Kipo.
 
 ## 3. Organiser ensemble : dépenses, cagnotte, date
@@ -53,8 +53,8 @@ Tu peux bloquer un utilisateur (il ne peut plus t'écrire en message privé ni v
 
 | Prestataire | Rôle | Données |
 |---|---|---|
-| **Supabase** (base de données et authentification, serveurs en France — région Paris ; stockage des fichiers) | Hébergement des données et connexion | Compte, événements, groupes, messages chiffrés, photos de profil, médias et albums chiffrés, comptes et cagnottes, moyens de remboursement, disponibilités |
-| **Render** | Hébergement du serveur de l'application | Toutes les requêtes passent par lui (adresse IP, journaux techniques) |
+| **Clever Cloud** (entreprise française, serveurs en France — zone Paris) | Hébergement du serveur de l'application, de la base de données (sauvegarde quotidienne) et des fichiers | Compte, événements, groupes, messages chiffrés, photos de profil, médias et albums chiffrés, comptes et cagnottes, moyens de remboursement, disponibilités ; adresse IP et journaux techniques |
+| **Brevo** (entreprise française) | Envoi des e-mails de l'application (code de confirmation, mot de passe oublié) | Ton adresse e-mail et le contenu de ces e-mails |
 | **Google Firebase Cloud Messaging** / **Apple Push** | Envoi des notifications | Jeton de notification, texte générique de l'alerte (jamais le contenu d'un message) |
 | **Google / Apple** | Connexion « Se connecter avec… » (facultative) ; coffre du téléphone pour ta clé de chiffrement | Identifiant et e-mail du compte choisi ; clé chiffrée, illisible pour eux |
 | **event-to-calendar.com** | Bouton « Ajouter au calendrier » (facultatif) | Titre, description et lieu de l'événement que tu ajoutes |

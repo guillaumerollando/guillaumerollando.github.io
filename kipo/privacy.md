@@ -10,7 +10,7 @@ autre_langue_nom: Français
 
 # Kipo Privacy Policy
 
-<p class="maj">Last updated: December 4, 2026</p>
+<p class="maj">Last updated: December 5, 2026</p>
 
 Kipo is an Android and iOS app to organise events and chat in groups, published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, who can be reached at **[{{ site.contact }}](mailto:{{ site.contact }})**.
 
@@ -19,7 +19,7 @@ Kipo is an Android and iOS app to organise events and chat in groups, published 
 ## 1. Your account data
 
 - **Identity:** email address, first and last name, profile photo (optional). Your email is never shown to other users.
-- **Sign-in:** password (stored encrypted by our authentication provider, never in plain text) or Google / Apple identifier.
+- **Sign-in:** password (stored hashed in our database, never in plain text) or Google / Apple identifier; a 6-digit code sent by email confirms your address and is used if you forget your password.
 - **Your activity in the app:** events you created or joined, invitation replies, groups, favourites, people met by QR code, users you blocked, reports you made.
 - **Device:** notification token (to send you alerts), IP address and device type in the server's technical logs.
 
@@ -27,7 +27,7 @@ Kipo is an Android and iOS app to organise events and chat in groups, published 
 
 - Messages (text, voice, photos, videos) and **event album photos** are **encrypted on your phone** before they are sent (AES-256-GCM, keys exchanged between members). We only store data we cannot read.
 - **Messages are erased from our servers at most 7 days after they are sent.** Album photos stay as long as the event exists (see "How long"). Messages you *save* and albums you keep as a *memory* stay only on your phone.
-- Your private encryption key is backed up in your phone's vault (Google Block Store on Android, iCloud Keychain on iPhone), encrypted by Google or Apple with your screen lock: neither they nor we can read it. For an email account, a backup copy encrypted with your password is also kept on our servers. If your key is lost, the other members' phones automatically send you back the keys of the conversations you share.
+- Your private encryption key is backed up in your phone's vault (Google Block Store on Android, iCloud Keychain on iPhone), encrypted by Google or Apple with your screen lock: neither they nor we can read it. For an email account, a backup copy encrypted with your password is also kept on our servers (we cannot read it). If your key is lost, the other members' phones automatically send you back the keys of the conversations you share.
 - Android automatic backups are disabled for Kipo.
 
 ## 3. Organising together: expenses, money pots, dates
@@ -53,8 +53,8 @@ You can block a user (they can no longer message you privately or see your avail
 
 | Provider | Role | Data |
 |---|---|---|
-| **Supabase** (database and authentication, servers in France — Paris region; file storage) | Data hosting and sign-in | Account, events, groups, encrypted messages, profile photos, encrypted media and albums, expenses and money pots, repayment details, availability |
-| **Render** | Hosting of the app server | All requests go through it (IP address, technical logs) |
+| **Clever Cloud** (French company, servers in France — Paris region) | Hosting of the app server, the database (daily backup) and files | Account, events, groups, encrypted messages, profile photos, encrypted media and albums, expenses and money pots, repayment details, availability; IP address and technical logs |
+| **Brevo** (French company) | Sending the app's emails (confirmation code, forgotten password) | Your email address and the content of these emails |
 | **Google Firebase Cloud Messaging** / **Apple Push** | Sending notifications | Notification token, generic alert text (never the content of a message) |
 | **Google / Apple** | "Sign in with…" (optional); phone vault for your encryption key | Identifier and email of the chosen account; encrypted key, unreadable to them |
 | **event-to-calendar.com** | "Add to calendar" button (optional) | Title, description and place of the event you add |
