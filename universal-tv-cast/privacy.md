@@ -30,6 +30,8 @@ This data is **never sent** to the publisher. It is deleted when you uninstall t
 
 **Backups:** like most apps, Universal TV Cast lets Android's automatic backup copy its data to your Google account (if you turned it on in Android), so you get it back on a new phone. Network passwords stay unreadable outside your phone. You can also make your own backup to a file (*Settings › Back up my data*), wherever you choose; it does not include network passwords.
 
+**Contrechamp:** Contrechamp, another app from the same studio, can read on your phone the list of films and series you can watch with Universal TV Cast (only their TMDB identifiers); nothing is sent off the phone.
+
 ## 2. Your local network
 
 To find your TVs, the app looks for them **on your local Wi-Fi network** (DLNA/UPnP and, in the Google Play version, Google Cast). To send a video, your phone serves it to the TV itself over that local network. To play films from your computer or network drive (NAS), the app connects to it directly with the username you entered. These exchanges stay on your local network.

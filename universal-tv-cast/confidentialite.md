@@ -30,6 +30,8 @@ Ces données ne sont **jamais envoyées** à l'éditeur. Elles sont supprimées 
 
 **Sauvegardes :** comme la plupart des applis, Universal TV Cast laisse la sauvegarde automatique d'Android copier ses données dans ton compte Google (si tu l'as activée dans Android), pour les retrouver sur un nouveau téléphone. Les mots de passe réseau y restent illisibles hors de ton téléphone. Tu peux aussi faire toi-même une sauvegarde dans un fichier (*Réglages › Sauvegarder mes données*), à l'endroit que tu choisis ; elle ne contient pas les mots de passe réseau.
 
+**Contrechamp :** Contrechamp, une autre appli du même studio, peut lire sur ton téléphone la liste des films et séries que tu peux regarder avec Universal TV Cast (seulement leurs identifiants TMDB) ; rien n'est envoyé hors du téléphone.
+
 ## 2. Ton réseau local
 
 Pour trouver tes télés, l'appli les cherche **sur ton réseau Wi-Fi local** (protocoles DLNA/UPnP et, dans la version Google Play, Google Cast). Pour envoyer une vidéo, ton téléphone la sert lui-même à la télé sur ce réseau local. Pour lire les films de ton ordinateur ou de ton disque réseau (NAS), l'appli s'y connecte directement, avec l'identifiant que tu as saisi. Ces échanges restent sur ton réseau local.
