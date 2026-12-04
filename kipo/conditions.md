@@ -10,7 +10,7 @@ autre_langue_nom: English
 
 # Conditions d'utilisation de Kipo
 
-<p class="maj">Dernière mise à jour : 9 octobre 2026</p>
+<p class="maj">Dernière mise à jour : 4 décembre 2026</p>
 
 ## 1. L'application
 
@@ -41,18 +41,22 @@ Tu peux **bloquer** et **signaler** un utilisateur dans les messages privés. Co
 
 Les messages et médias sont effacés de nos serveurs **7 jours** après l'envoi. Les messages enregistrés restent sur les téléphones qui les ont reçus. Nous ne sommes pas responsables de ce que les autres membres conservent.
 
-## 6. Disponibilité et garantie
+## 6. Dépenses partagées et cagnottes
+
+Kipo aide à tenir les comptes d'un événement (qui a payé quoi, qui doit combien, qui participe à une cagnotte) et affiche les moyens de remboursement que chacun choisit de renseigner. **Kipo ne reçoit, ne garde et ne transfère aucun argent** : les virements se font directement entre utilisateurs, avec leur banque ou leur service de paiement, sous leur responsabilité. Kipo n'est pas partie aux accords entre participants et ne garantit pas qu'une dette sera remboursée. Ne renseigne que tes propres moyens de remboursement.
+
+## 7. Disponibilité et garantie
 
 Le service est fourni « en l'état », sans garantie de disponibilité continue. Nous pouvons le modifier ou l'interrompre. Dans les limites permises par la loi, notre responsabilité est limitée aux dommages directs.
 
-## 7. Données personnelles
+## 8. Données personnelles
 
 Voir la [politique de confidentialité](confidentialite).
 
-## 8. Modifications
+## 9. Modifications
 
 Nous pouvons modifier ces conditions ; la date change et l'application t'informe des changements importants. Continuer à utiliser Kipo vaut acceptation.
 
-## 9. Droit applicable et litiges
+## 10. Droit applicable et litiges
 
 Droit français. En cas de litige, tu peux nous écrire à [{{ site.contact }}](mailto:{{ site.contact }}) pour trouver une solution amiable ; en tant que consommateur, tu peux recourir à un médiateur de la consommation et saisir les tribunaux compétents.

@@ -10,7 +10,7 @@ autre_langue_nom: Français
 
 # Kipo Terms of Use
 
-<p class="maj">Last updated: October 9, 2026</p>
+<p class="maj">Last updated: December 4, 2026</p>
 
 ## 1. The app
 
@@ -41,18 +41,22 @@ You can **block** and **report** a user in private messages. Because messages ar
 
 Messages and media are erased from our servers **7 days** after sending. Saved messages stay on the phones that received them. We are not responsible for what other members keep.
 
-## 6. Availability and warranty
+## 6. Shared expenses and money pots
+
+Kipo helps keep an event's accounts (who paid what, who owes how much, who takes part in a money pot) and shows the repayment details each person chooses to add. **Kipo does not receive, hold or transfer any money**: transfers are made directly between users, with their bank or payment service, under their own responsibility. Kipo is not a party to agreements between participants and does not guarantee that a debt will be repaid. Only add your own repayment details.
+
+## 7. Availability and warranty
 
 The service is provided "as is", with no guarantee of continuous availability. We may change or interrupt it. To the extent permitted by law, our liability is limited to direct damages.
 
-## 7. Personal data
+## 8. Personal data
 
 See the [privacy policy](privacy).
 
-## 8. Changes
+## 9. Changes
 
 We may change these terms; the date changes and the app informs you of important changes. Continuing to use Kipo means acceptance.
 
-## 9. Governing law and disputes
+## 10. Governing law and disputes
 
 French law. In case of a dispute you can write to [{{ site.contact }}](mailto:{{ site.contact }}) to find an amicable solution; as a consumer you may use a consumer mediator and bring the matter before the competent courts.
