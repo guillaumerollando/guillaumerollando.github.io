@@ -5,8 +5,9 @@ Pages publiques des jeux et applis de Rollando Studio : présentation et **pages
 
 **Publication (depuis le 2026-12-05)** : les pages sont servies sur **https://rollandostudio.com/<appli>/…**, chez
 Clever Cloud. Elles sont rendues à partir du **dernier commit** de ce dépôt par l'outil de publication des sites
-statiques du studio (`~/Dev/sites-statiques`, voir son `LISEZ-MOI.md`) : commiter ici, puis reconstruire et pousser
-depuis cet outil, avec l'accord de Guillaume. **Un `git push` ici ne publie plus rien sur rollandostudio.com.**
+statiques du studio (`~/Dev/sites-statiques`, voir son `LISEZ-MOI.md`). **Pousser `main` ici (avec l'accord de
+Guillaume) met en ligne** : un crochet `pre-push` lance la publication, en ligne ~1 min après (journal
+`~/Dev/sites-statiques/publication.log`).
 L'ancienne adresse https://guillaumerollando.github.io/ (GitHub Pages) existe encore mais n'est plus la référence :
 elle doit à terme rediriger vers rollandostudio.com.
 
