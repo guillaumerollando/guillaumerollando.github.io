@@ -23,7 +23,9 @@ To create an account, the app asks for:
 - your **email address** and a **password** (the password is never stored in plain text: only an encrypted fingerprint is kept);
 - a **username**, which other members can see.
 
-On iPhone, you can also **sign in with Apple**: Apple then sends us an identifier, your email (possibly hidden by Apple) and, on your first sign-in, your name if you agree to share it.
+To confirm the address is yours, we email you a **6-digit code** (valid for one hour). The same kind of code is used if you forget your password. A sign-up that is never confirmed is deleted after 7 days.
+
+You can also **sign in with Google** (on Android) or **with Apple** (on iPhone). Google or Apple then sends us an identifier, your email (Apple may hide it) and your name if you agree to share it. We never receive your Google or Apple password, nor access to your account with them.
 
 You can add a **display name** and a **bio**, and list the **streaming services** you subscribe to (so they are highlighted on title pages).
 
@@ -62,6 +64,8 @@ On Android, if **Universal TV Cast** (another app by {{ site.editeur }}) is inst
 ## 6. Where your data is stored
 
 - The app's server (the API) and the database are hosted by **Clever Cloud** (Clever Cloud SAS, a French company based in Nantes), on servers located in **France**. Your data stays in France.
+- Emails (confirmation and password reset codes) are sent by **Brevo** (Sendinblue SAS, a French company based in Paris), which receives your email address and the code, nothing else.
+- **Notifications** (likes, comments, new followers, new seasons) go through Google's **Firebase Cloud Messaging**, the service that delivers them to your phone: Google receives a technical identifier of your phone and the text of the notification. You can turn them off in your phone's settings.
 - Connections between the app and our servers are **encrypted** (HTTPS).
 
 These providers act only on our behalf. **We do not sell or rent your data**, and the app contains **no advertising and no analytics or tracking tools**.

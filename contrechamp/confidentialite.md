@@ -23,7 +23,9 @@ Pour créer un compte, l'appli demande :
 - ton **adresse email** et un **mot de passe** (le mot de passe n'est jamais stocké en clair : seule une empreinte chiffrée est conservée) ;
 - un **nom d'utilisateur**, que les autres membres voient.
 
-Sur iPhone, tu peux aussi te connecter **avec Apple** : Apple nous transmet alors un identifiant, ton email (éventuellement masqué par Apple) et, à la première connexion, ton nom si tu acceptes de le partager.
+Pour confirmer que l'adresse est bien la tienne, nous t'envoyons un **code à 6 chiffres** par email (valable une heure). Le même code sert si tu oublies ton mot de passe. Une inscription jamais confirmée est effacée au bout de 7 jours.
+
+Tu peux aussi te connecter **avec Google** (sur Android) ou **avec Apple** (sur iPhone). Google ou Apple nous transmet alors un identifiant, ton email (Apple peut le masquer) et ton nom si tu acceptes de le partager. Nous ne recevons ni ton mot de passe Google ou Apple, ni l'accès à ton compte chez eux.
 
 Tu peux ajouter un **nom affiché** et une **bio**, et indiquer les **plateformes de streaming** auxquelles tu es abonné (pour les mettre en avant sur les fiches).
 
@@ -62,6 +64,8 @@ Sur Android, si **Universal TV Cast** (une autre appli de {{ site.editeur }}) es
 ## 6. Où sont tes données
 
 - Le serveur de l'appli (l'API) et la base de données sont hébergés par **Clever Cloud** (Clever Cloud SAS, entreprise française basée à Nantes), sur des serveurs situés en **France**. Tes données restent en France.
+- Les emails (codes de confirmation et de mot de passe oublié) sont envoyés par **Brevo** (Sendinblue SAS, entreprise française basée à Paris), qui reçoit ton adresse email et le code, rien d'autre.
+- Les **notifications** (j'aime, commentaires, nouveaux abonnés, nouvelles saisons) passent par **Firebase Cloud Messaging** de Google, le service qui les achemine jusqu'à ton téléphone : Google reçoit un identifiant technique de ton téléphone et le texte de la notification. Tu peux les couper dans les réglages de ton téléphone.
 - Les connexions entre l'appli et nos serveurs sont **chiffrées** (HTTPS).
 
 Ces prestataires agissent uniquement pour notre compte. **Nous ne vendons ni ne louons tes données**, et l'appli ne contient **ni publicité, ni outil d'analyse ou de suivi**.
