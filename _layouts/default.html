@@ -11,6 +11,6 @@
 <main>
 {{ content }}
 </main>
-<footer>{{ site.editeur }} · <a href="mailto:{{ site.contact }}">{{ site.contact }}</a></footer>
+<footer>{{ site.editeur }} · <a href="mailto:{{ site.contact }}">{{ site.contact }}</a><br>{% if page.lang == "en" %}{{ site.heberge_en }}{% else %}{{ site.heberge }}{% endif %}</footer>
 </body>
 </html>
