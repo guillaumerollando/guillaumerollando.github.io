@@ -14,7 +14,7 @@ autre_langue_nom: Français
 
 Contrechamp is an app for tracking films and series, with a social network built around reviews, published by **{{ site.editeur }}** ({{ site.pays }}), who can be reached at **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. This page explains what data the app uses, why, and how you can control it.
 
-**In short:** you need an account to use Contrechamp. Your diary, ratings, reviews and profile are stored on our servers, and your profile and reviews are visible to other members. No ads, no data selling, no tracking tools. You can delete your account and everything in it from the app, at any time.
+**In short:** you need an account to use Contrechamp. Your diary, ratings, reviews and profile are stored on our servers, and your profile and reviews are visible to other members. The app shows a few **discreet ads**, except for members of **La Loge** (optional subscription); no data selling, no analytics tools. You can delete your account and everything in it from the app, at any time.
 
 ## 1. Your account
 
@@ -68,21 +68,40 @@ On Android, if **Universal TV Cast** (another app by {{ site.editeur }}) is inst
 - **Notifications** (likes, comments, new followers, new seasons) go through Google's **Firebase Cloud Messaging**, the service that delivers them to your phone: Google receives a technical identifier of your phone and the text of the notification. You can turn them off in your phone's settings.
 - Connections between the app and our servers are **encrypted** (HTTPS).
 
-These providers act only on our behalf. **We do not sell or rent your data**, and the app contains **no advertising and no analytics or tracking tools**.
+These providers act only on our behalf. **We do not sell or rent your data**, and the app contains **no analytics tools** tracking your use. Ads and the subscription are described just below.
 
-## 7. How long we keep it
+## 7. Advertising
+
+The app shows a few **native ads**, labelled "Sponsored", in your feed, in Discover and at the bottom of title pages. They are provided by **Google AdMob** (Google Ireland Ltd).
+
+- The first time you open the app, a Google **consent form** asks whether you accept personalised ads. Without your consent, no personalised ads are requested.
+- To show and measure ads, Google receives technical information from your phone: Android **advertising ID**, IP address, model, language. It receives **neither your account, nor your diary, nor your reviews**.
+- You can change your mind at any time: *Settings › Ad privacy*. You can also reset or delete your advertising ID in Android settings.
+- Members of **La Loge** see no ads, and AdMob is not loaded for them.
+
+Google's rules: [policies.google.com/technologies/ads](https://policies.google.com/technologies/ads).
+
+## 8. "La Loge" subscription
+
+La Loge is an **optional** subscription that removes ads and adds appearance options. Payment is handled by **Google Play**: we never receive your payment details.
+
+To know who is subscribed, we use **RevenueCat** (RevenueCat Inc., United States), which receives the subscription status from Google Play (plan, dates, country, price) and an anonymous identifier linked to your Contrechamp account. Transfers to the United States are covered by the European Commission's standard contractual clauses. We only keep the end date of your subscription.
+
+Your appearance choices (theme, tab bar) stay on your phone.
+
+## 9. How long we keep it
 
 - Your account and everything in it are kept **for as long as your account exists**.
 - Sign-in tokens expire after **60 days** without use.
 - A review or comment removed by moderation is no longer displayed; the record of the removal and of the report is kept for as long as needed to handle it and prevent abuse.
 
-## 8. Deleting your account {#deleting-your-account}
+## 10. Deleting your account {#deleting-your-account}
 
 In the app: *Settings › Delete my account*. Deletion is **immediate and permanent**: your profile, diary, ratings, reviews, comments, likes, follows, lists, blocks and reports are erased from our servers.
 
 If you no longer have access to the app, write to **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})** from your account's email address, stating your username: your account will be deleted within 30 days at the latest.
 
-## 9. Why we use this data (legal bases)
+## 11. Why we use this data (legal bases)
 
 | Use | Legal basis (GDPR) |
 |---|---|
@@ -91,15 +110,18 @@ If you no longer have access to the app, write to **[{{ site.confidentialite }}]
 | Letterboxd import | Performance of a contract, at your request |
 | Reports, blocking, moderation, fighting abuse | Legitimate interest in keeping a respectful community, and legal obligations regarding illegal content |
 | Account security (password fingerprint, limiting sign-in attempts) | Legitimate interest in protecting accounts |
+| Personalised ads | Your consent (Google form, changeable in settings) |
+| Non-personalised ads | Legitimate interest in funding a free service |
+| La Loge subscription | Performance of the contract |
 
-## 10. Minimum age
+## 12. Minimum age
 
 Contrechamp is intended for people aged **13 and over**. If you are under 15, talk to a parent before creating an account.
 
-## 11. Your rights
+## 13. Your rights
 
 You can **view and correct** your information at any time (*Settings › Edit my profile*) and **delete everything** (section 8). Under the GDPR, you also have the right of access, rectification, erasure, objection, restriction and **portability** (receiving a copy of your data): write to **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. You can also lodge a complaint with the French data protection authority, the **CNIL** ([cnil.fr](https://www.cnil.fr/fr/plaintes)).
 
-## 12. Changes
+## 14. Changes
 
 This policy may change as the app evolves (new feature, new provider, Premium offer). The date at the top of the page shows the latest version; if there is a significant change, the app will let you know.

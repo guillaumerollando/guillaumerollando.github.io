@@ -14,7 +14,7 @@ autre_langue_nom: English
 
 Contrechamp est une appli de suivi de films et de séries, avec un réseau social centré sur la critique, éditée par **{{ site.editeur }}** ({{ site.pays }}), joignable à l'adresse **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Cette page explique quelles données l'appli utilise, pourquoi, et comment les contrôler.
 
-**En résumé :** il faut un compte pour utiliser Contrechamp. Ton journal, tes notes, tes critiques et ton profil sont enregistrés sur nos serveurs, et ton profil et tes critiques sont visibles des autres membres. Pas de publicité, pas de revente de données, pas d'outil de suivi. Tu peux supprimer ton compte et tout ce qu'il contient depuis l'appli, à tout moment.
+**En résumé :** il faut un compte pour utiliser Contrechamp. Ton journal, tes notes, tes critiques et ton profil sont enregistrés sur nos serveurs, et ton profil et tes critiques sont visibles des autres membres. L'appli affiche quelques **publicités discrètes**, sauf pour les membres de **La Loge** (abonnement facultatif) ; aucune revente de données, aucun outil d'analyse. Tu peux supprimer ton compte et tout ce qu'il contient depuis l'appli, à tout moment.
 
 ## 1. Ton compte
 
@@ -68,21 +68,40 @@ Sur Android, si **Universal TV Cast** (une autre appli de {{ site.editeur }}) es
 - Les **notifications** (j'aime, commentaires, nouveaux abonnés, nouvelles saisons) passent par **Firebase Cloud Messaging** de Google, le service qui les achemine jusqu'à ton téléphone : Google reçoit un identifiant technique de ton téléphone et le texte de la notification. Tu peux les couper dans les réglages de ton téléphone.
 - Les connexions entre l'appli et nos serveurs sont **chiffrées** (HTTPS).
 
-Ces prestataires agissent uniquement pour notre compte. **Nous ne vendons ni ne louons tes données**, et l'appli ne contient **ni publicité, ni outil d'analyse ou de suivi**.
+Ces prestataires agissent uniquement pour notre compte. **Nous ne vendons ni ne louons tes données**, et l'appli ne contient **aucun outil d'analyse** de ton usage. Les publicités et l'abonnement sont décrits juste en dessous.
 
-## 7. Combien de temps
+## 7. Publicité
+
+L'appli montre quelques **annonces natives**, marquées « Sponsorisé », dans le fil, dans Découvrir et en bas des fiches. Elles sont fournies par **Google AdMob** (Google Ireland Ltd).
+
+- À la première ouverture, un **formulaire de consentement** de Google te demande si tu acceptes des annonces personnalisées. Sans ton accord, aucune annonce personnalisée n'est demandée.
+- Pour afficher et mesurer les annonces, Google reçoit des informations techniques de ton téléphone : **identifiant publicitaire** Android, adresse IP, modèle, langue. Il ne reçoit **ni ton compte, ni ton journal, ni tes critiques**.
+- Tu peux changer d'avis à tout moment : *Réglages › Confidentialité des annonces*. Tu peux aussi réinitialiser ou supprimer ton identifiant publicitaire dans les réglages Android.
+- Les membres de **La Loge** ne voient aucune annonce, et AdMob n'est alors pas chargé.
+
+Règles de Google : [policies.google.com/technologies/ads](https://policies.google.com/technologies/ads).
+
+## 8. Abonnement « La Loge »
+
+La Loge est un abonnement **facultatif** qui retire les publicités et ajoute des options d'apparence. Le paiement est fait par **Google Play** : nous ne recevons jamais tes coordonnées bancaires.
+
+Pour savoir qui est abonné, nous utilisons **RevenueCat** (RevenueCat Inc., États-Unis), qui reçoit de Google Play l'état de l'abonnement (formule, dates, pays, prix) et un identifiant anonyme rattaché à ton compte Contrechamp. Les transferts vers les États-Unis sont encadrés par les clauses contractuelles types de la Commission européenne. Nous gardons seulement la date de fin de ton abonnement.
+
+Tes choix d'apparence (thème, barre d'onglets) restent sur ton téléphone.
+
+## 9. Combien de temps
 
 - Ton compte et tout ce qu'il contient sont gardés **tant que ton compte existe**.
 - Les jetons de connexion expirent au bout de **60 jours** sans utilisation.
 - Une critique ou un commentaire retiré par la modération n'est plus affiché ; la trace du retrait et du signalement est conservée le temps nécessaire au traitement et à la prévention des abus.
 
-## 8. Supprimer ton compte {#supprimer-ton-compte}
+## 10. Supprimer ton compte {#supprimer-ton-compte}
 
 Dans l'appli : *Réglages › Supprimer mon compte*. La suppression est **immédiate et définitive** : ton profil, ton journal, tes notes, critiques, commentaires, « j'aime », abonnements, listes, blocages et signalements sont effacés de nos serveurs.
 
 Si tu n'as plus accès à l'appli, écris à **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})** depuis l'adresse de ton compte, en indiquant ton nom d'utilisateur : ton compte sera supprimé sous 30 jours au plus tard.
 
-## 9. Pourquoi ces données (bases légales)
+## 11. Pourquoi ces données (bases légales)
 
 | Usage | Base légale (RGPD) |
 |---|---|
@@ -91,15 +110,18 @@ Si tu n'as plus accès à l'appli, écris à **[{{ site.confidentialite }}](mail
 | Import Letterboxd | Exécution du contrat, à ta demande |
 | Signalements, blocages, modération, lutte contre les abus | Intérêt légitime à garder une communauté respectueuse, et obligations légales sur les contenus illicites |
 | Sécurité du compte (empreinte du mot de passe, limitation des tentatives de connexion) | Intérêt légitime à protéger les comptes |
+| Annonces personnalisées | Ton consentement (formulaire de Google, modifiable dans les réglages) |
+| Annonces non personnalisées | Intérêt légitime à financer un service gratuit |
+| Abonnement La Loge | Exécution du contrat |
 
-## 10. Âge minimum
+## 12. Âge minimum
 
 Contrechamp s'adresse aux personnes de **13 ans et plus**. Si tu as moins de 15 ans, parles-en à un parent avant de créer un compte.
 
-## 11. Tes droits
+## 13. Tes droits
 
 Tu peux à tout moment **consulter et corriger** tes informations (*Réglages › Modifier mon profil*) et **tout supprimer** (section 8). Conformément au RGPD, tu disposes aussi d'un droit d'accès, de rectification, d'effacement, d'opposition, de limitation et de **portabilité** (recevoir une copie de tes données) : écris à **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Tu peux aussi adresser une réclamation à la **CNIL** ([cnil.fr](https://www.cnil.fr/fr/plaintes)).
 
-## 12. Modifications
+## 14. Modifications
 
 Cette politique peut évoluer avec l'appli (nouvelle fonction, nouveau prestataire, offre Premium). La date en haut de page indique la dernière version ; en cas de changement important, l'appli te le signalera.
