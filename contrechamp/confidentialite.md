@@ -61,7 +61,7 @@ Sur Android, si **Universal TV Cast** (une autre appli de {{ site.editeur }}) es
 
 ## 6. Où sont tes données
 
-- Le serveur de l'appli (l'API) et la base de données sont hébergés par **Clever Cloud** (Clever Cloud SAS, entreprise française basée à Nantes), sur des serveurs situés en **France (région de Paris)**. Tes données restent en France.
+- Le serveur de l'appli (l'API) et la base de données sont hébergés par **Clever Cloud** (Clever Cloud SAS, entreprise française basée à Nantes), sur des serveurs situés en **France**. Tes données restent en France.
 - Les connexions entre l'appli et nos serveurs sont **chiffrées** (HTTPS).
 
 Ces prestataires agissent uniquement pour notre compte. **Nous ne vendons ni ne louons tes données**, et l'appli ne contient **ni publicité, ni outil d'analyse ou de suivi**.

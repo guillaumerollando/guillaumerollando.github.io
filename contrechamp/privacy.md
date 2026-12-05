@@ -61,7 +61,7 @@ On Android, if **Universal TV Cast** (another app by {{ site.editeur }}) is inst
 
 ## 6. Where your data is stored
 
-- The app's server (the API) and the database are hosted by **Clever Cloud** (Clever Cloud SAS, a French company based in Nantes), on servers located in **France (Paris region)**. Your data stays in France.
+- The app's server (the API) and the database are hosted by **Clever Cloud** (Clever Cloud SAS, a French company based in Nantes), on servers located in **France**. Your data stays in France.
 - Connections between the app and our servers are **encrypted** (HTTPS).
 
 These providers act only on our behalf. **We do not sell or rent your data**, and the app contains **no advertising and no analytics or tracking tools**.
