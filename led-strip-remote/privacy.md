@@ -12,7 +12,7 @@ autre_langue_nom: Français
 
 <p class="maj">Last updated: October 9, 2026</p>
 
-Universal LED Strip Remote is an Android app to control LED strips, published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, reachable at **[{{ site.contact }}](mailto:{{ site.contact }})**.
+Universal LED Strip Remote is an Android app to control LED strips, published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, reachable at **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**.
 
 **In short:** no account, no ads, no analytics, no server. Everything you save stays on your phone. The app only talks to your strips: over Bluetooth, on your local Wi-Fi or by infrared.
 
@@ -69,7 +69,7 @@ The app is meant for people aged 13 and over. It collects no data, and therefore
 
 Since the data stays on your phone, you control it directly: to erase it, use "Forget this strip", delete a room, uninstall the app or clear its data.
 
-Under the GDPR, you have the right to access, rectify, erase, object and restrict processing. For any question: **[{{ site.contact }}](mailto:{{ site.contact }})**. You can also lodge a complaint with the French data protection authority, the **CNIL** ([cnil.fr](https://www.cnil.fr/en/)).
+Under the GDPR, you have the right to access, rectify, erase, object and restrict processing. For any question: **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. You can also lodge a complaint with the French data protection authority, the **CNIL** ([cnil.fr](https://www.cnil.fr/en/)).
 
 ## 12. Changes
 

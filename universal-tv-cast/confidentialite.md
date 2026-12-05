@@ -12,7 +12,7 @@ autre_langue_nom: English
 
 <p class="maj">Dernière mise à jour : 4 décembre 2026</p>
 
-Universal TV Cast est une appli Android éditée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.contact }}](mailto:{{ site.contact }})**. Cette page explique quelles données l'appli utilise, pourquoi, et comment les contrôler.
+Universal TV Cast est une appli Android éditée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Cette page explique quelles données l'appli utilise, pourquoi, et comment les contrôler.
 
 **En résumé :** pas de compte, pas de publicité, pas de mesure d'audience, et aucun serveur de l'éditeur : rien n'est envoyé à l'éditeur. L'appli parle directement à ta télé sur ton Wi-Fi, et à quelques services publics pour trouver des affiches, des sous-titres, des chaînes, des radios et des photos, sans jamais leur dire qui tu es.
 
@@ -93,7 +93,7 @@ Universal TV Cast s'adresse aux personnes de 13 ans et plus. Elle ne s'adresse p
 
 Comme les données de l'appli restent sur ton téléphone, tu en as le contrôle direct : *Réglages › Effacer l'historique de lecture*, ou effacer les données de l'appli, ou la désinstaller. L'éditeur ne détient aucune donnée sur toi, hormis les e-mails que tu lui envoies.
 
-Conformément au RGPD, tu disposes d'un droit d'accès, de rectification, d'effacement, d'opposition et de limitation. Pour toute question : **[{{ site.contact }}](mailto:{{ site.contact }})**. Tu peux aussi adresser une réclamation à la **CNIL** ([cnil.fr](https://www.cnil.fr/fr/plaintes)).
+Conformément au RGPD, tu disposes d'un droit d'accès, de rectification, d'effacement, d'opposition et de limitation. Pour toute question : **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Tu peux aussi adresser une réclamation à la **CNIL** ([cnil.fr](https://www.cnil.fr/fr/plaintes)).
 
 ## 12. Modifications
 

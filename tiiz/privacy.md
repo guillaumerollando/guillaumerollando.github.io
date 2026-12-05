@@ -12,7 +12,7 @@ autre_langue_nom: Français
 
 <p class="maj">Last updated: November 24, 2026</p>
 
-Tiiz is a party game for Android published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, reachable at **[{{ site.contact }}](mailto:{{ site.contact }})**. This page explains what data the game uses, why, and how you can control it.
+Tiiz is a party game for Android published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, reachable at **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. This page explains what data the game uses, why, and how you can control it.
 
 **In short:** no account, no sign-up, no server. Names and settings stay on your phone; multiplayer only goes through your local Wi-Fi. The game shows a short ad provided by Google AdMob when a game starts, which uses data from your device depending on your consent choice. You can remove ads with a one-time purchase.
 
@@ -77,7 +77,7 @@ Tiiz is intended for people aged 13 and over. It is not directed at children und
 
 Since the game's data stays on your phone, you control it directly: erasing it = uninstalling the game or clearing its data. For advertising data, you can withdraw your consent in the game and manage your advertising ID in Android.
 
-Under the GDPR you have the right of access, rectification, erasure, objection and restriction. For any question: **[{{ site.contact }}](mailto:{{ site.contact }})**. You may also lodge a complaint with the **CNIL** ([cnil.fr](https://www.cnil.fr/en/make-a-complaint)).
+Under the GDPR you have the right of access, rectification, erasure, objection and restriction. For any question: **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. You may also lodge a complaint with the **CNIL** ([cnil.fr](https://www.cnil.fr/en/make-a-complaint)).
 
 ## 10. Changes
 

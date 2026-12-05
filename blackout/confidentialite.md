@@ -12,7 +12,7 @@ autre_langue_nom: English
 
 <p class="maj">Dernière mise à jour : 9 octobre 2026</p>
 
-Jimmy's Blackout est un jeu de cartes pour Android édité par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.contact }}](mailto:{{ site.contact }})**. Cette page explique quelles données le jeu utilise, pourquoi, et comment les contrôler.
+Jimmy's Blackout est un jeu de cartes pour Android édité par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Cette page explique quelles données le jeu utilise, pourquoi, et comment les contrôler.
 
 **En résumé :** pas de compte, pas d'inscription, pas de serveur. Ta progression reste sur ton téléphone. Le jeu affiche une courte publicité fournie par Google AdMob au début d'une partie, qui utilise des données de ton appareil selon ton choix de consentement. Tu peux retirer la publicité par un achat unique.
 
@@ -71,7 +71,7 @@ Jimmy's Blackout s'adresse aux personnes de 13 ans et plus. Il ne s'adresse pas 
 
 Comme les données du jeu restent sur ton téléphone, tu en as le contrôle direct : les effacer = désinstaller le jeu ou effacer ses données. Pour les données publicitaires, tu peux retirer ton consentement dans le jeu et gérer ton identifiant publicitaire dans Android.
 
-Conformément au RGPD, tu disposes d'un droit d'accès, de rectification, d'effacement, d'opposition et de limitation. Pour toute question : **[{{ site.contact }}](mailto:{{ site.contact }})**. Tu peux aussi adresser une réclamation à la **CNIL** ([cnil.fr](https://www.cnil.fr/fr/plaintes)).
+Conformément au RGPD, tu disposes d'un droit d'accès, de rectification, d'effacement, d'opposition et de limitation. Pour toute question : **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Tu peux aussi adresser une réclamation à la **CNIL** ([cnil.fr](https://www.cnil.fr/fr/plaintes)).
 
 ## 9. Modifications
 

@@ -13,4 +13,4 @@ Envoie tes vidéos, tes photos, ta musique et tes chaînes sur ta télé, depuis
 
 - [Politique de confidentialité](confidentialite) · [Privacy Policy](privacy)
 - [Conditions d'utilisation](conditions) · [Terms of Use](terms)
-- Contact : [{{ site.contact }}](mailto:{{ site.contact }})
+- Contact : [{{ site.support }}](mailto:{{ site.support }})

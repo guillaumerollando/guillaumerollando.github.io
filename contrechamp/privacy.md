@@ -12,7 +12,7 @@ autre_langue_nom: Français
 
 <p class="maj">Last updated: December 5, 2026</p>
 
-Contrechamp is an app for tracking films and series, with a social network built around reviews, published by **{{ site.editeur }}** ({{ site.pays }}), who can be reached at **[{{ site.contact }}](mailto:{{ site.contact }})**. This page explains what data the app uses, why, and how you can control it.
+Contrechamp is an app for tracking films and series, with a social network built around reviews, published by **{{ site.editeur }}** ({{ site.pays }}), who can be reached at **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. This page explains what data the app uses, why, and how you can control it.
 
 **In short:** you need an account to use Contrechamp. Your diary, ratings, reviews and profile are stored on our servers, and your profile and reviews are visible to other members. No ads, no data selling, no tracking tools. You can delete your account and everything in it from the app, at any time.
 
@@ -76,7 +76,7 @@ These providers act only on our behalf. **We do not sell or rent your data**, an
 
 In the app: *Settings › Delete my account*. Deletion is **immediate and permanent**: your profile, diary, ratings, reviews, comments, likes, follows, lists, blocks and reports are erased from our servers.
 
-If you no longer have access to the app, write to **[{{ site.contact }}](mailto:{{ site.contact }})** from your account's email address, stating your username: your account will be deleted within 30 days at the latest.
+If you no longer have access to the app, write to **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})** from your account's email address, stating your username: your account will be deleted within 30 days at the latest.
 
 ## 9. Why we use this data (legal bases)
 
@@ -94,7 +94,7 @@ Contrechamp is intended for people aged **13 and over**. If you are under 15, ta
 
 ## 11. Your rights
 
-You can **view and correct** your information at any time (*Settings › Edit my profile*) and **delete everything** (section 8). Under the GDPR, you also have the right of access, rectification, erasure, objection, restriction and **portability** (receiving a copy of your data): write to **[{{ site.contact }}](mailto:{{ site.contact }})**. You can also lodge a complaint with the French data protection authority, the **CNIL** ([cnil.fr](https://www.cnil.fr/fr/plaintes)).
+You can **view and correct** your information at any time (*Settings › Edit my profile*) and **delete everything** (section 8). Under the GDPR, you also have the right of access, rectification, erasure, objection, restriction and **portability** (receiving a copy of your data): write to **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. You can also lodge a complaint with the French data protection authority, the **CNIL** ([cnil.fr](https://www.cnil.fr/fr/plaintes)).
 
 ## 12. Changes
 

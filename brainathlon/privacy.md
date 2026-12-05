@@ -12,7 +12,7 @@ autre_langue_nom: Français
 
 <p class="maj">Last updated: October 8, 2026</p>
 
-Brainathlon is a puzzle game for Android published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, who can be reached at **[{{ site.contact }}](mailto:{{ site.contact }})**. This page explains what data the game uses, why, and how you can control it.
+Brainathlon is a puzzle game for Android published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, who can be reached at **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. This page explains what data the game uses, why, and how you can control it.
 
 **In short:** no account, no sign-up, no server. Your progress stays on your phone. After the first 3 free days, the game shows a few ads provided by Google AdMob, which uses data from your device according to your consent choice. You can remove ads with a one-time purchase.
 
@@ -80,7 +80,7 @@ Brainathlon is for people aged 13 and over. It is not directed at children under
 
 Since the game's data stays on your phone, you control it directly: to erase it, uninstall the game or clear its data. For advertising data, you can withdraw consent in the game and manage your advertising ID in Android.
 
-Under the GDPR, you have the right to access, rectify, erase, object to and restrict processing. For any question: **[{{ site.contact }}](mailto:{{ site.contact }})**. You may also lodge a complaint with the French data protection authority, the **CNIL** ([cnil.fr](https://www.cnil.fr/en/home)), or your local authority.
+Under the GDPR, you have the right to access, rectify, erase, object to and restrict processing. For any question: **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. You may also lodge a complaint with the French data protection authority, the **CNIL** ([cnil.fr](https://www.cnil.fr/en/home)), or your local authority.
 
 ## 11. Changes
 

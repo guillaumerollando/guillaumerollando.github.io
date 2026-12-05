@@ -13,4 +13,4 @@ Des casse-têtes quotidiens habillés en sports olympiques : 18 épreuves, une s
 
 - [Politique de confidentialité](confidentialite) · [Privacy Policy](privacy)
 - [Conditions d'utilisation](conditions) · [Terms of Use](terms)
-- Contact : [{{ site.contact }}](mailto:{{ site.contact }})
+- Contact : [{{ site.support }}](mailto:{{ site.support }})

@@ -12,7 +12,7 @@ autre_langue_nom: Français
 
 <p class="maj">Last updated: December 5, 2026</p>
 
-Kipo is an Android and iOS app to organise events and chat in groups, published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, who can be reached at **[{{ site.contact }}](mailto:{{ site.contact }})**.
+Kipo is an Android and iOS app to organise events and chat in groups, published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, who can be reached at **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**.
 
 **In short:** you need an account (email, Google or Apple). Your messages and your event album photos are end-to-end encrypted: we cannot see them. Messages are erased from our servers after 7 days. Kipo never handles your money, only reads your calendar if you ask it to (and keeps only the times), and only shares your availability if you turn it on. No ads, no usage analytics, no selling of data. You can delete your account at any time from the app or at [kipo-app.fr/delete-account](https://kipo-app.fr/delete-account).
 
@@ -104,7 +104,7 @@ Kipo is for people **aged 15 and over**. If you think a younger child has an acc
 
 ## 12. Your rights
 
-You can access, correct, erase or retrieve your data, and restrict or object to its processing, by writing to [{{ site.contact }}](mailto:{{ site.contact }}). We reply within one month. You can also file a complaint with the **CNIL** ([cnil.fr](https://www.cnil.fr)).
+You can access, correct, erase or retrieve your data, and restrict or object to its processing, by writing to [{{ site.confidentialite }}](mailto:{{ site.confidentialite }}). We reply within one month. You can also file a complaint with the **CNIL** ([cnil.fr](https://www.cnil.fr)).
 
 ## 13. Changes
 

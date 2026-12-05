@@ -3,7 +3,9 @@
 title: "Rollando Studio — jeux et applis"
 lang: fr
 editeur: "Rollando Studio"             # nom d'éditeur affiché (Play Console, pages, pied de page)
-contact: "rollandostudio@gmail.com"      # adresse pro de Rollando Studio (décision de Guillaume, 2026-10-10) ; guija35 = compte perso, ne plus l utiliser
+contact: "contact@rollandostudio.com"   # adresse publique du studio (2026-12-05), redirigée vers la boîte pro Gmail ; jamais l'adresse Gmail ni le compte perso
+confidentialite: "confidentialite@rollandostudio.com"   # demandes RGPD, pages de confidentialité (2026-12-05)
+support: "support@rollandostudio.com"   # signaler un problème (2026-12-05)
 pays: "France"
 heberge: "Hébergé en France."
 heberge_en: "Hosted in France."

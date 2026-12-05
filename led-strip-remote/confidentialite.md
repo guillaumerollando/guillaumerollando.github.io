@@ -12,7 +12,7 @@ autre_langue_nom: English
 
 <p class="maj">Dernière mise à jour : 9 octobre 2026</p>
 
-Universal LED Strip Remote (« Télécommande Ruban LED » en français) est une appli Android pour piloter des rubans LED, éditée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.contact }}](mailto:{{ site.contact }})**.
+Universal LED Strip Remote (« Télécommande Ruban LED » en français) est une appli Android pour piloter des rubans LED, éditée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**.
 
 **En résumé :** pas de compte, pas de pub, pas de statistiques, pas de serveur. Tout ce que tu enregistres reste sur ton téléphone. L'appli ne parle qu'à tes rubans : en Bluetooth, sur ton Wi-Fi local ou en infrarouge.
 
@@ -69,7 +69,7 @@ L'appli s'adresse aux personnes de 13 ans et plus. Elle ne collecte aucune donn�
 
 Comme les données restent sur ton téléphone, tu en as le contrôle direct : les effacer = « Oublier ce ruban », supprimer une pièce, désinstaller l'appli ou effacer ses données.
 
-Conformément au RGPD, tu disposes d'un droit d'accès, de rectification, d'effacement, d'opposition et de limitation. Pour toute question : **[{{ site.contact }}](mailto:{{ site.contact }})**. Tu peux aussi adresser une réclamation à la **CNIL** ([cnil.fr](https://www.cnil.fr/fr/plaintes)).
+Conformément au RGPD, tu disposes d'un droit d'accès, de rectification, d'effacement, d'opposition et de limitation. Pour toute question : **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Tu peux aussi adresser une réclamation à la **CNIL** ([cnil.fr](https://www.cnil.fr/fr/plaintes)).
 
 ## 12. Modifications
 

@@ -14,4 +14,4 @@ Tes films et tes séries, épisode par épisode, et le regard des autres. Un jou
 - [Politique de confidentialité](confidentialite) · [Privacy Policy](privacy)
 - [Conditions d'utilisation](conditions) · [Terms of Use](terms)
 - [Supprimer mon compte](confidentialite#supprimer-ton-compte) · [Delete my account](privacy#deleting-your-account)
-- Contact : [{{ site.contact }}](mailto:{{ site.contact }})
+- Contact : [{{ site.support }}](mailto:{{ site.support }})

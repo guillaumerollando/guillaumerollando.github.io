@@ -13,4 +13,4 @@ Une seule appli gratuite pour tes rubans LED Bluetooth et à télécommande infr
 
 - [Politique de confidentialité](confidentialite) · [Privacy Policy](privacy)
 - [Conditions d'utilisation](conditions) · [Terms of Use](terms)
-- Contact : [{{ site.contact }}](mailto:{{ site.contact }})
+- Contact : [{{ site.support }}](mailto:{{ site.support }})

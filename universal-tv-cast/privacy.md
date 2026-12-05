@@ -12,7 +12,7 @@ autre_langue_nom: Français
 
 <p class="maj">Last updated: December 4, 2026</p>
 
-Universal TV Cast is an Android app published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, reachable at **[{{ site.contact }}](mailto:{{ site.contact }})**. This page explains what data the app uses, why, and how you control it.
+Universal TV Cast is an Android app published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, reachable at **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. This page explains what data the app uses, why, and how you control it.
 
 **In short:** no account, no ads, no analytics, and no publisher server: nothing is sent to the publisher. The app talks directly to your TV over your Wi-Fi, and to a few public services to find posters, subtitles, channels, radio stations and photos, without ever telling them who you are.
 
@@ -93,7 +93,7 @@ Universal TV Cast is intended for people aged 13 and over. It is not directed at
 
 Since the app's data stays on your phone, you control it directly: *Settings › Clear playback history*, clear the app's data, or uninstall it. The publisher holds no data about you, apart from the e-mails you send.
 
-Under the GDPR, you have the right of access, rectification, erasure, objection and restriction. For any question: **[{{ site.contact }}](mailto:{{ site.contact }})**. You can also lodge a complaint with the French data protection authority, the **CNIL** ([cnil.fr](https://www.cnil.fr/en/home)), or your local authority.
+Under the GDPR, you have the right of access, rectification, erasure, objection and restriction. For any question: **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. You can also lodge a complaint with the French data protection authority, the **CNIL** ([cnil.fr](https://www.cnil.fr/en/home)), or your local authority.
 
 ## 12. Changes
 

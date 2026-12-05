@@ -13,4 +13,4 @@ Le jeu de soirée entre amis : des dizaines de manches tirées au sort (Qui de n
 
 - [Politique de confidentialité](confidentialite) · [Privacy Policy](privacy)
 - [Conditions d'utilisation](conditions) · [Terms of Use](terms)
-- Contact : [{{ site.contact }}](mailto:{{ site.contact }})
+- Contact : [{{ site.support }}](mailto:{{ site.support }})

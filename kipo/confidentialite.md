@@ -12,7 +12,7 @@ autre_langue_nom: English
 
 <p class="maj">Dernière mise à jour : 5 décembre 2026</p>
 
-Kipo est une application Android et iOS pour organiser des événements et discuter en groupe, publiée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement est **{{ site.editeur }}**, joignable à **[{{ site.contact }}](mailto:{{ site.contact }})**.
+Kipo est une application Android et iOS pour organiser des événements et discuter en groupe, publiée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement est **{{ site.editeur }}**, joignable à **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**.
 
 **En bref :** il faut un compte (e-mail, Google ou Apple). Tes messages et les photos de tes albums sont chiffrés de bout en bout : nous ne pouvons pas les voir. Les messages sont effacés de nos serveurs au bout de 7 jours. Kipo ne touche jamais à ton argent, ne lit ton agenda que si tu le demandes (et n'en garde que les horaires), et ne partage tes disponibilités que si tu l'actives. Pas de publicité, pas d'analyse de ton usage, pas de vente de données. Tu peux supprimer ton compte à tout moment depuis l'appli ou sur [kipo-app.fr/delete-account](https://kipo-app.fr/delete-account).
 
@@ -104,7 +104,7 @@ Kipo est réservé aux personnes de **15 ans et plus**. Si tu penses qu'un enfan
 
 ## 12. Tes droits
 
-Tu peux accéder à tes données, les corriger, les effacer, les récupérer, limiter ou t'opposer à leur traitement, en écrivant à [{{ site.contact }}](mailto:{{ site.contact }}). Nous répondons sous un mois. Tu peux aussi déposer une réclamation auprès de la **CNIL** ([cnil.fr](https://www.cnil.fr)).
+Tu peux accéder à tes données, les corriger, les effacer, les récupérer, limiter ou t'opposer à leur traitement, en écrivant à [{{ site.confidentialite }}](mailto:{{ site.confidentialite }}). Nous répondons sous un mois. Tu peux aussi déposer une réclamation auprès de la **CNIL** ([cnil.fr](https://www.cnil.fr)).
 
 ## 13. Modifications
 

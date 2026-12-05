@@ -14,4 +14,4 @@ Organise tes événements, discute avec tes groupes et retrouve les gens que tu 
 - [Politique de confidentialité](confidentialite) · [Privacy Policy](privacy)
 - [Conditions d'utilisation](conditions) · [Terms of Use](terms)
 - [Supprimer mon compte](https://kipo-app.fr/delete-account) · [Delete my account](https://kipo-app.fr/delete-account)
-- Contact : [{{ site.contact }}](mailto:{{ site.contact }})
+- Contact : [{{ site.support }}](mailto:{{ site.support }})
