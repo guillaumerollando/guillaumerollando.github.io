@@ -90,7 +90,7 @@ The app asks for: Internet access, network and Wi-Fi state, and receiving local 
 On iPhone, the app does fewer things than on Android and follows the same principles: no account, no ads, no analytics, no publisher server. What differs from the sections above:
 
 - **What stays on your iPhone**: your history ("Continue"), the chosen TV, the media servers on your network and your settings. Data from the sites you visit (cookies) stays in the built-in browser. Like any app's, this data may be part of your iPhone's iCloud or computer backup, if you turned it on.
-- **Local network**: iOS asks your permission to access the local network, to find your TVs (DLNA/UPnP and Google Cast) and media servers. You can withdraw it in *Settings › Privacy & Security › Local Network*. Google's Google Cast library is included (see section 2).
+- **Local network**: iOS asks your permission to access the local network, to find your TVs (DLNA/UPnP and Google Cast) and media servers. You can withdraw it in *Settings › Privacy & Security › Local Network*. Google's Google Cast library is included (see section 2): according to Google, it collects a device identifier, usage and diagnostic data, **not linked to your identity and never used to track you**, to make Google Cast work and improve it.
 - **Online services**: only the sites you open in the browser (search through DuckDuckGo), and the posters and videos of the free films (Wikimedia Commons, Internet Archive, Blender). No TMDB, online subtitles, channels or radio stations on iPhone for now.
 - **Photos and videos**: read only when you pick them yourself with the iOS picker; the app has no access to your whole photo library.
 - **No purchase** in the iPhone version for now.
