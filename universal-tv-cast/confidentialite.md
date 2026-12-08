@@ -10,9 +10,9 @@ autre_langue_nom: English
 
 # Politique de confidentialité de Universal TV Cast
 
-<p class="maj">Dernière mise à jour : 4 décembre 2026</p>
+<p class="maj">Dernière mise à jour : 8 décembre 2026</p>
 
-Universal TV Cast est une appli Android éditée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Cette page explique quelles données l'appli utilise, pourquoi, et comment les contrôler.
+Universal TV Cast est une appli pour Android et iPhone éditée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Cette page explique quelles données l'appli utilise, pourquoi, et comment les contrôler.
 
 **En résumé :** pas de compte, pas de publicité, pas de mesure d'audience, et aucun serveur de l'éditeur : rien n'est envoyé à l'éditeur. L'appli parle directement à ta télé sur ton Wi-Fi, et à quelques services publics pour trouver des affiches, des sous-titres, des chaînes, des radios et des photos, sans jamais leur dire qui tu es.
 
@@ -85,16 +85,28 @@ L'appli demande : l'accès à Internet, à l'état du réseau et du Wi-Fi, et la
 | E-mail « Signaler un problème » | Ta demande (exécution du contrat) |
 | Rapports de plantage | Intérêt légitime à corriger les bugs |
 
-## 10. Enfants
+## 10. Version iPhone
+
+Sur iPhone, l'appli fait moins de choses que sur Android, et suit les mêmes principes : pas de compte, pas de pub, pas de mesure d'audience, aucun serveur de l'éditeur. Ce qui change par rapport aux sections ci-dessus :
+
+- **Ce qui reste sur ton iPhone** : ton historique (« Reprendre »), la télé choisie, les serveurs multimédias de ton réseau et tes réglages. Les données des sites visités (cookies) restent dans le navigateur intégré. Comme toutes les applis, ces données peuvent faire partie de la sauvegarde iCloud ou sur ordinateur de ton iPhone, si tu l'as activée.
+- **Réseau local** : iOS te demande l'autorisation d'accéder au réseau local, pour trouver tes télés (DLNA/UPnP et Google Cast) et tes serveurs multimédias. Tu peux la retirer dans *Réglages › Confidentialité et sécurité › Réseau local*. La bibliothèque Google Cast de Google est incluse (voir section 2).
+- **Services en ligne** : seulement les sites que tu ouvres dans le navigateur (recherche par DuckDuckGo), et les affiches et vidéos des films libres (Wikimedia Commons, Internet Archive, Blender). Pas de TMDB, de sous-titres en ligne, de chaînes ni de radios sur iPhone pour l'instant.
+- **Photos et vidéos** : lues seulement quand tu les choisis toi-même dans le sélecteur d'iOS ; l'appli n'a pas accès à toute ta photothèque.
+- **Pas d'achat** dans la version iPhone pour l'instant.
+- **Noter l'appli** passe par l'App Store (Apple) ; **signaler un problème** ouvre ton appli de mail, comme sur Android.
+- **Rapports de plantage** : si tu as accepté de partager les données d'analyse avec les développeurs dans les réglages de l'iPhone, Apple peut transmettre à l'éditeur des rapports de plantage **anonymes**, utilisés seulement pour corriger les bugs.
+
+## 11. Enfants
 
 Universal TV Cast s'adresse aux personnes de 13 ans et plus. Elle ne s'adresse pas aux enfants de moins de 13 ans et ne collecte pas sciemment leurs données.
 
-## 11. Tes droits
+## 12. Tes droits
 
 Comme les données de l'appli restent sur ton téléphone, tu en as le contrôle direct : *Réglages › Effacer l'historique de lecture*, ou effacer les données de l'appli, ou la désinstaller. L'éditeur ne détient aucune donnée sur toi, hormis les e-mails que tu lui envoies.
 
 Conformément au RGPD, tu disposes d'un droit d'accès, de rectification, d'effacement, d'opposition et de limitation. Pour toute question : **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Tu peux aussi adresser une réclamation à la **CNIL** ([cnil.fr](https://www.cnil.fr/fr/plaintes)).
 
-## 12. Modifications
+## 13. Modifications
 
 Cette politique peut évoluer avec l'appli (nouvelle fonction, nouveau service). La date en haut de page indique la dernière version.
