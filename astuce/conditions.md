@@ -1,22 +1,22 @@
 ---
 layout: default
 lang: fr
-title: Conditions d'utilisation — Astuce
-app: Astuce
+title: Conditions d'utilisation — Matheureka
+app: Matheureka
 app_url: /astuce/
 autre_langue: /astuce/terms
 autre_langue_nom: English
 ---
 
-# Conditions d'utilisation d'Astuce
+# Conditions d'utilisation de Matheureka
 
 <p class="maj">Dernière mise à jour : 7 décembre 2026</p>
 
-Ces conditions s'appliquent à l'appli **Astuce**, éditée par **{{ site.editeur }}** ({{ site.pays }} ; [{{ site.contact }}](mailto:{{ site.contact }})). En installant l'appli, tu les acceptes.
+Ces conditions s'appliquent à l'appli **Matheureka**, éditée par **{{ site.editeur }}** ({{ site.pays }} ; [{{ site.contact }}](mailto:{{ site.contact }})). En installant l'appli, tu les acceptes.
 
 ## 1. L'appli
 
-Astuce est gratuite. Pendant les 3 premiers jours, elle est sans publicité. Ensuite, elle affiche de temps en temps une publicité courte en quittant un problème terminé, jamais au milieu d'un problème. L'appli fonctionne entièrement hors connexion ; sans connexion, aucune publicité n'est affichée.
+Matheureka est gratuite. Pendant les 3 premiers jours, elle est sans publicité. Ensuite, elle affiche de temps en temps une publicité courte en quittant un problème terminé, jamais au milieu d'un problème. L'appli fonctionne entièrement hors connexion ; sans connexion, aucune publicité n'est affichée.
 
 Les problèmes et leurs solutions sont écrits et vérifiés avec soin, pour le plaisir de chercher. Si tu trouves une erreur, dis-le-nous par « Signaler un problème » : nous la corrigerons.
 

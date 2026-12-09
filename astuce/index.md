@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Astuce
-app: Astuce
+title: Matheureka
+app: Matheureka
 app_url: /astuce/
 ---
 
-# Astuce
+# Matheureka
 
 Des petits casse-têtes de maths où l'on cherche l'astuce : un brouillon pour griffonner, la solution qui se dessine et toujours le pourquoi. Dix paliers, trois rendez-vous par jour, sans compte et sans connexion obligatoire.
 

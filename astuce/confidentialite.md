@@ -1,18 +1,18 @@
 ---
 layout: default
 lang: fr
-title: Politique de confidentialité — Astuce
-app: Astuce
+title: Politique de confidentialité — Matheureka
+app: Matheureka
 app_url: /astuce/
 autre_langue: /astuce/privacy
 autre_langue_nom: English
 ---
 
-# Politique de confidentialité d'Astuce
+# Politique de confidentialité de Matheureka
 
 <p class="maj">Dernière mise à jour : 7 décembre 2026</p>
 
-Astuce est une appli de casse-têtes de maths pour Android éditée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Cette page explique quelles données l'appli utilise, pourquoi, et comment les contrôler.
+Matheureka est une appli de casse-têtes de maths pour Android éditée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Cette page explique quelles données l'appli utilise, pourquoi, et comment les contrôler.
 
 **En résumé :** pas de compte, pas d'inscription, pas de serveur. Ta progression et tes brouillons restent sur ton téléphone (et suivent sur ton prochain téléphone grâce à la sauvegarde d'Android). Après les 3 jours offerts, l'appli affiche un peu de publicité fournie par Google AdMob, qui utilise des données de ton appareil selon ton choix de consentement. Tu peux retirer la publicité par un achat unique.
 
@@ -77,7 +77,7 @@ L'appli utilise : l'accès au réseau et à l'état du réseau (publicité, acha
 
 ## 9. Enfants
 
-Astuce s'adresse aux personnes de 13 ans et plus. Elle ne s'adresse pas aux enfants de moins de 13 ans et ne collecte pas sciemment leurs données.
+Matheureka s'adresse aux personnes de 13 ans et plus. Elle ne s'adresse pas aux enfants de moins de 13 ans et ne collecte pas sciemment leurs données.
 
 ## 10. Tes droits
 

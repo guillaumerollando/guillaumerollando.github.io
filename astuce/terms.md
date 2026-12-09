@@ -1,22 +1,22 @@
 ---
 layout: default
 lang: en
-title: Terms of Use — Astuce
-app: Astuce
+title: Terms of Use — Matheureka
+app: Matheureka
 app_url: /astuce/
 autre_langue: /astuce/conditions
 autre_langue_nom: Français
 ---
 
-# Astuce Terms of Use
+# Matheureka Terms of Use
 
 <p class="maj">Last updated: December 7, 2026</p>
 
-These terms apply to the **Astuce** app, published by **{{ site.editeur }}** ({{ site.pays }}; [{{ site.contact }}](mailto:{{ site.contact }})). By installing the app, you accept them.
+These terms apply to the **Matheureka** app, published by **{{ site.editeur }}** ({{ site.pays }}; [{{ site.contact }}](mailto:{{ site.contact }})). By installing the app, you accept them.
 
 ## 1. The app
 
-Astuce is free. For the first 3 days, it has no ads. After that, it occasionally shows a short ad when you leave a finished puzzle, never in the middle of one. The app works fully offline; when offline, no ads are shown.
+Matheureka is free. For the first 3 days, it has no ads. After that, it occasionally shows a short ad when you leave a finished puzzle, never in the middle of one. The app works fully offline; when offline, no ads are shown.
 
 Puzzles and solutions are written and checked with care, for the fun of searching. If you find a mistake, tell us through "Report a problem": we will fix it.
 
