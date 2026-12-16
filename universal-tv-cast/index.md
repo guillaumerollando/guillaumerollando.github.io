@@ -46,6 +46,8 @@ Rien ne part vers nos serveurs : il n'y en a pas.
 
 ## Pages utiles
 
+- [Caster sur une télé sans Chromecast](/blog/caster-tele-sans-chromecast)
+- [Comparatif des applis de cast sans pub](/blog/alternative-web-video-caster-sans-pub)
 - [Politique de confidentialité](confidentialite) · [Privacy Policy](privacy)
 - [Conditions d'utilisation](conditions) · [Terms of Use](terms)
 - Contact : [{{ site.support }}](mailto:{{ site.support }})

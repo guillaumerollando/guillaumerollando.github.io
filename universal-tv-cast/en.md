@@ -47,6 +47,8 @@ Nothing goes to our servers: there are none.
 
 ## Useful pages
 
+- [How to cast to a TV without Chromecast](/blog/cast-to-tv-without-chromecast)
+- [Cast apps with no ads, compared](/blog/web-video-caster-alternative-no-ads)
 - [Privacy Policy](privacy) · [Politique de confidentialité](confidentialite)
 - [Terms of Use](terms) · [Conditions d'utilisation](conditions)
 - Contact: [{{ site.support }}](mailto:{{ site.support }})
