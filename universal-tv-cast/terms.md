@@ -1,22 +1,22 @@
 ---
 layout: default
 lang: en
-title: Terms of Use — Universal TV Cast
-app: Universal TV Cast
+title: Terms of Use — Tivicast
+app: Tivicast
 app_url: /universal-tv-cast/
 autre_langue: /universal-tv-cast/conditions
 autre_langue_nom: Français
 ---
 
-# Universal TV Cast Terms of Use
+# Tivicast Terms of Use
 
-<p class="maj">Last updated: December 3, 2026</p>
+<p class="maj">Last updated: December 16, 2026</p>
 
-These terms apply to the **Universal TV Cast** app, published by **{{ site.editeur }}** ({{ site.pays }}; [{{ site.contact }}](mailto:{{ site.contact }})). By installing the app, you accept them.
+These terms apply to the **Tivicast** (formerly Universal TV Cast) app, published by **{{ site.editeur }}** ({{ site.pays }}; [{{ site.contact }}](mailto:{{ site.contact }})). By installing the app, you accept them.
 
 ## 1. The app
 
-Universal TV Cast is free and ad-free. It sends to your TV what **you** choose: your files, those on your network, the videos of the sites you visit, your channel lists. It works with DLNA TVs and, in the Google Play version, Google Cast; it cannot guarantee playback on every TV or of every format.
+Tivicast is free and ad-free. It sends to your TV what **you** choose: your files, those on your network, the videos of the sites you visit, your channel lists. It works with DLNA TVs and, in the Google Play version, Google Cast; it cannot guarantee playback on every TV or of every format.
 
 ## 2. No content provided
 
@@ -33,7 +33,7 @@ The app is **independent**: it is not affiliated with or endorsed by TV manufact
 
 ## 4. Use
 
-The app is for people aged 13 and over. Its source code is **free software** under the [GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.html): you may copy, study, modify and redistribute it under that license. The names "Universal TV Cast" and "{{ site.editeur }}" and the logo are not covered by that license: a modified version must use another name.
+The app is for people aged 13 and over. Its source code is **free software** under the [GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.html): you may copy, study, modify and redistribute it under that license. The names "Tivicast" and "{{ site.editeur }}" and the logo are not covered by that license: a modified version must use another name.
 
 ## 5. Third-party services
 

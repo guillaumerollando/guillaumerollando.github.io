@@ -1,18 +1,18 @@
 ---
 layout: default
 lang: fr
-title: Politique de confidentialité — Universal TV Cast
-app: Universal TV Cast
+title: Politique de confidentialité — Tivicast
+app: Tivicast
 app_url: /universal-tv-cast/
 autre_langue: /universal-tv-cast/privacy
 autre_langue_nom: English
 ---
 
-# Politique de confidentialité de Universal TV Cast
+# Politique de confidentialité de Tivicast
 
-<p class="maj">Dernière mise à jour : 8 décembre 2026</p>
+<p class="maj">Dernière mise à jour : 16 décembre 2026</p>
 
-Universal TV Cast est une appli pour Android et iPhone éditée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Cette page explique quelles données l'appli utilise, pourquoi, et comment les contrôler.
+Tivicast (anciennement Universal TV Cast) est une appli pour Android et iPhone éditée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Cette page explique quelles données l'appli utilise, pourquoi, et comment les contrôler.
 
 **En résumé :** pas de compte, pas de publicité, pas de mesure d'audience, et aucun serveur de l'éditeur : rien n'est envoyé à l'éditeur. L'appli parle directement à ta télé sur ton Wi-Fi, et à quelques services publics pour trouver des affiches, des sous-titres, des chaînes, des radios et des photos, sans jamais leur dire qui tu es.
 
@@ -28,9 +28,9 @@ L'appli enregistre **uniquement sur ton appareil** :
 
 Ces données ne sont **jamais envoyées** à l'éditeur. Elles sont supprimées si tu désinstalles l'appli ou effaces ses données dans les réglages d'Android.
 
-**Sauvegardes :** comme la plupart des applis, Universal TV Cast laisse la sauvegarde automatique d'Android copier ses données dans ton compte Google (si tu l'as activée dans Android), pour les retrouver sur un nouveau téléphone. Les mots de passe réseau y restent illisibles hors de ton téléphone. Tu peux aussi faire toi-même une sauvegarde dans un fichier (*Réglages › Sauvegarder mes données*), à l'endroit que tu choisis ; elle ne contient pas les mots de passe réseau.
+**Sauvegardes :** comme la plupart des applis, Tivicast laisse la sauvegarde automatique d'Android copier ses données dans ton compte Google (si tu l'as activée dans Android), pour les retrouver sur un nouveau téléphone. Les mots de passe réseau y restent illisibles hors de ton téléphone. Tu peux aussi faire toi-même une sauvegarde dans un fichier (*Réglages › Sauvegarder mes données*), à l'endroit que tu choisis ; elle ne contient pas les mots de passe réseau.
 
-**Contrechamp :** Contrechamp, une autre appli du même studio, peut lire sur ton téléphone la liste des films et séries que tu peux regarder avec Universal TV Cast (seulement leurs identifiants TMDB) ; rien n'est envoyé hors du téléphone.
+**Contrechamp :** Contrechamp, une autre appli du même studio, peut lire sur ton téléphone la liste des films et séries que tu peux regarder avec Tivicast (seulement leurs identifiants TMDB) ; rien n'est envoyé hors du téléphone.
 
 ## 2. Ton réseau local
 
@@ -99,7 +99,7 @@ Sur iPhone, l'appli fait moins de choses que sur Android, et suit les mêmes pri
 
 ## 11. Enfants
 
-Universal TV Cast s'adresse aux personnes de 13 ans et plus. Elle ne s'adresse pas aux enfants de moins de 13 ans et ne collecte pas sciemment leurs données.
+Tivicast s'adresse aux personnes de 13 ans et plus. Elle ne s'adresse pas aux enfants de moins de 13 ans et ne collecte pas sciemment leurs données.
 
 ## 12. Tes droits
 

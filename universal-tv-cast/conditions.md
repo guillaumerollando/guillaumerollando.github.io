@@ -1,22 +1,22 @@
 ---
 layout: default
 lang: fr
-title: Conditions d'utilisation — Universal TV Cast
-app: Universal TV Cast
+title: Conditions d'utilisation — Tivicast
+app: Tivicast
 app_url: /universal-tv-cast/
 autre_langue: /universal-tv-cast/terms
 autre_langue_nom: English
 ---
 
-# Conditions d'utilisation de Universal TV Cast
+# Conditions d'utilisation de Tivicast
 
-<p class="maj">Dernière mise à jour : 3 décembre 2026</p>
+<p class="maj">Dernière mise à jour : 16 décembre 2026</p>
 
-Ces conditions s'appliquent à l'appli **Universal TV Cast**, éditée par **{{ site.editeur }}** ({{ site.pays }} ; [{{ site.contact }}](mailto:{{ site.contact }})). En installant l'appli, tu les acceptes.
+Ces conditions s'appliquent à l'appli **Tivicast** (anciennement Universal TV Cast), éditée par **{{ site.editeur }}** ({{ site.pays }} ; [{{ site.contact }}](mailto:{{ site.contact }})). En installant l'appli, tu les acceptes.
 
 ## 1. L'appli
 
-Universal TV Cast est gratuite et sans publicité. Elle envoie sur ta télé ce que **tu** choisis : tes fichiers, ceux de ton réseau, les vidéos des sites que tu visites, tes listes de chaînes. Elle fonctionne avec les télés compatibles DLNA et, dans la version Google Play, Google Cast ; elle ne peut pas garantir la lecture sur toutes les télés ni de tous les formats.
+Tivicast est gratuite et sans publicité. Elle envoie sur ta télé ce que **tu** choisis : tes fichiers, ceux de ton réseau, les vidéos des sites que tu visites, tes listes de chaînes. Elle fonctionne avec les télés compatibles DLNA et, dans la version Google Play, Google Cast ; elle ne peut pas garantir la lecture sur toutes les télés ni de tous les formats.
 
 ## 2. Aucun contenu fourni
 
@@ -33,7 +33,7 @@ L'appli est **indépendante** : elle n'est ni affiliée, ni approuvée par les f
 
 ## 4. Utilisation
 
-L'appli est réservée aux personnes de 13 ans et plus. Son code source est un **logiciel libre** sous licence [GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.fr.html) : tu peux le copier, l'étudier, le modifier et le redistribuer selon cette licence. Le nom « Universal TV Cast », le nom « {{ site.editeur }} » et le logo ne sont pas couverts par cette licence : une version modifiée doit porter un autre nom.
+L'appli est réservée aux personnes de 13 ans et plus. Son code source est un **logiciel libre** sous licence [GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.fr.html) : tu peux le copier, l'étudier, le modifier et le redistribuer selon cette licence. Le nom « Tivicast », le nom « {{ site.editeur }} » et le logo ne sont pas couverts par cette licence : une version modifiée doit porter un autre nom.
 
 ## 5. Services tiers
 

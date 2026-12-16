@@ -1,18 +1,18 @@
 ---
 layout: default
 lang: en
-title: Privacy Policy — Universal TV Cast
-app: Universal TV Cast
+title: Privacy Policy — Tivicast
+app: Tivicast
 app_url: /universal-tv-cast/
 autre_langue: /universal-tv-cast/confidentialite
 autre_langue_nom: Français
 ---
 
-# Universal TV Cast Privacy Policy
+# Tivicast Privacy Policy
 
-<p class="maj">Last updated: December 8, 2026</p>
+<p class="maj">Last updated: December 16, 2026</p>
 
-Universal TV Cast is an app for Android and iPhone published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, reachable at **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. This page explains what data the app uses, why, and how you control it.
+Tivicast (formerly Universal TV Cast) is an app for Android and iPhone published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, reachable at **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. This page explains what data the app uses, why, and how you control it.
 
 **In short:** no account, no ads, no analytics, and no publisher server: nothing is sent to the publisher. The app talks directly to your TV over your Wi-Fi, and to a few public services to find posters, subtitles, channels, radio stations and photos, without ever telling them who you are.
 
@@ -28,9 +28,9 @@ The app stores **only on your device**:
 
 This data is **never sent** to the publisher. It is deleted when you uninstall the app or clear its data in Android settings.
 
-**Backups:** like most apps, Universal TV Cast lets Android's automatic backup copy its data to your Google account (if you turned it on in Android), so you get it back on a new phone. Network passwords stay unreadable outside your phone. You can also make your own backup to a file (*Settings › Back up my data*), wherever you choose; it does not include network passwords.
+**Backups:** like most apps, Tivicast lets Android's automatic backup copy its data to your Google account (if you turned it on in Android), so you get it back on a new phone. Network passwords stay unreadable outside your phone. You can also make your own backup to a file (*Settings › Back up my data*), wherever you choose; it does not include network passwords.
 
-**Contrechamp:** Contrechamp, another app from the same studio, can read on your phone the list of films and series you can watch with Universal TV Cast (only their TMDB identifiers); nothing is sent off the phone.
+**Contrechamp:** Contrechamp, another app from the same studio, can read on your phone the list of films and series you can watch with Tivicast (only their TMDB identifiers); nothing is sent off the phone.
 
 ## 2. Your local network
 
@@ -99,7 +99,7 @@ On iPhone, the app does fewer things than on Android and follows the same princi
 
 ## 11. Children
 
-Universal TV Cast is intended for people aged 13 and over. It is not directed at children under 13 and does not knowingly collect their data.
+Tivicast is intended for people aged 13 and over. It is not directed at children under 13 and does not knowingly collect their data.
 
 ## 12. Your rights
 
