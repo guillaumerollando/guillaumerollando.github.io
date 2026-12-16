@@ -10,7 +10,7 @@ autre_langue_nom: English
 
 # Politique de confidentialité de Universal LED Strip Remote
 
-<p class="maj">Dernière mise à jour : 14 décembre 2026</p>
+<p class="maj">Dernière mise à jour : 16 décembre 2026</p>
 
 Universal LED Strip Remote (« Télécommande Ruban LED » en français) est une appli pour Android et iPhone qui pilote les rubans LED et les lumières connectées. Elle est éditée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**.
 
@@ -53,7 +53,8 @@ Si tu touches « Signaler un problème » ou secoues le téléphone, l'appli pr�
 - la version de l'appli et du système ;
 - le modèle du téléphone, la langue et l'écran ouvert ;
 - le nombre et le type de tes lumières, l'état du Bluetooth ;
-- les noms des appareils Bluetooth vus à la dernière recherche.
+- les noms des appareils Bluetooth vus à la dernière recherche et, pour ceux qui n'ont pas de nom, leur type et le code de leur fabricant (jamais leur adresse) ;
+- ta réponse à la question « Comment commandes-tu ce ruban d'habitude ? », si l'appli n'a rien trouvé.
 
 Ces informations servent seulement à corriger le problème. Le mail ne part que si tu l'envoies. Il est conservé le temps de te répondre.
 

@@ -10,7 +10,7 @@ autre_langue_nom: Français
 
 # Universal LED Strip Remote Privacy Policy
 
-<p class="maj">Last updated: December 14, 2026</p>
+<p class="maj">Last updated: December 16, 2026</p>
 
 Universal LED Strip Remote is an Android and iPhone app that controls LED strips and smart lights. It is published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, reachable at **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**.
 
@@ -53,7 +53,8 @@ If you tap "Report a problem" or shake the phone, the app prepares an email that
 - the app and system version;
 - the phone model, the language and the open screen;
 - the number and type of your lights, and the Bluetooth status;
-- the names of the Bluetooth devices seen during the last search.
+- the names of the Bluetooth devices seen during the last search and, for those without a name, their type and manufacturer code (never their address);
+- your answer to the question "How do you usually control this strip?", if the app found nothing.
 
 This information is used only to fix the problem. The email only leaves if you send it. It is kept for as long as it takes to answer you.
 
