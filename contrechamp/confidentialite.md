@@ -10,7 +10,7 @@ autre_langue_nom: English
 
 # Politique de confidentialité de Contrechamp
 
-<p class="maj">Dernière mise à jour : 16 décembre 2026</p>
+<p class="maj">Dernière mise à jour : 21 décembre 2026</p>
 
 Contrechamp est une appli de suivi de films et de séries, avec un réseau social centré sur la critique, éditée par **{{ site.editeur }}** ({{ site.pays }}), joignable à l'adresse **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Cette page explique quelles données l'appli utilise, pourquoi, et comment les contrôler.
 
@@ -98,7 +98,7 @@ Contrechamp s'adresse aux personnes de **13 ans et plus**. Si tu as moins de 15 
 
 ## 11. Tes droits
 
-Tu peux à tout moment **consulter et corriger** tes informations (*Réglages › Modifier mon profil*) et **tout supprimer** (section 8). Conformément au RGPD, tu disposes aussi d'un droit d'accès, de rectification, d'effacement, d'opposition, de limitation et de **portabilité** (recevoir une copie de tes données) : écris à **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Tu peux aussi adresser une réclamation à la **CNIL** ([cnil.fr](https://www.cnil.fr/fr/plaintes)).
+Tu peux à tout moment **consulter et corriger** tes informations (*Réglages › Modifier mon profil*), **récupérer une copie de tes données** dans un fichier que tu gardes (*Réglages › Exporter mes données*, à partir de la version 1.1) et **tout supprimer** (section 8). Conformément au RGPD, tu disposes aussi d'un droit d'accès, de rectification, d'effacement, d'opposition, de limitation et de **portabilité** : pour les exercer autrement que dans l'appli, écris à **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Tu peux aussi adresser une réclamation à la **CNIL** ([cnil.fr](https://www.cnil.fr/fr/plaintes)).
 
 ## 12. Modifications
 

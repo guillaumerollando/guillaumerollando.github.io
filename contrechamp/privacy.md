@@ -10,7 +10,7 @@ autre_langue_nom: Français
 
 # Contrechamp Privacy Policy
 
-<p class="maj">Last updated: December 16, 2026</p>
+<p class="maj">Last updated: December 21, 2026</p>
 
 Contrechamp is an app for tracking films and series, with a social network built around reviews, published by **{{ site.editeur }}** ({{ site.pays }}), who can be reached at **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. This page explains what data the app uses, why, and how you can control it.
 
@@ -98,7 +98,7 @@ Contrechamp is intended for people aged **13 and over**. If you are under 15, ta
 
 ## 11. Your rights
 
-You can **view and correct** your information at any time (*Settings › Edit my profile*) and **delete everything** (section 8). Under the GDPR, you also have the right of access, rectification, erasure, objection, restriction and **portability** (receiving a copy of your data): write to **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. You can also lodge a complaint with the French data protection authority, the **CNIL** ([cnil.fr](https://www.cnil.fr/fr/plaintes)).
+You can **view and correct** your information at any time (*Settings › Edit my profile*), **get a copy of your data** in a file you keep (*Settings › Export my data*, from version 1.1) and **delete everything** (section 8). Under the GDPR, you also have the right of access, rectification, erasure, objection, restriction and **portability**: to exercise them other than in the app, write to **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. You can also lodge a complaint with the French data protection authority, the **CNIL** ([cnil.fr](https://www.cnil.fr/fr/plaintes)).
 
 ## 12. Changes
 
