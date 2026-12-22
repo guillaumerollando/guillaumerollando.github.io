@@ -10,11 +10,11 @@ autre_langue_nom: Français
 
 # Universal LED Strip Remote Privacy Policy
 
-<p class="maj">Last updated: December 16, 2026</p>
+<p class="maj">Last updated: December 22, 2026</p>
 
 Universal LED Strip Remote is an Android and iPhone app that controls LED strips and smart lights. It is published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, reachable at **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**.
 
-**In short:** no account, no ads, no analytics, no server. Everything you save stays on your phone. The app only talks to your lights: over Bluetooth, on your local Wi-Fi or by infrared.
+**In short:** no account, no ads, no analytics, no server. Nothing is sent to the publisher: everything you save stays on your phone, and in its backup if you turned it on. The app only talks to your lights: over Bluetooth, on your local Wi-Fi or by infrared.
 
 ## 1. What stays on your phone
 
@@ -23,10 +23,12 @@ The app stores **only on your device**:
 - the lights you add: the name you give them, their type, the Bluetooth or local network address of their controller, the codes of their infrared remote;
 - your rooms, and which lights are in each room;
 - your scenes and patterns;
+- your schedules;
+- your approximate location, rounded to about ten kilometers, if you set a schedule at sunrise or sunset;
 - the last state sent to each light (on or off, color, effect), because many controllers don't report it back;
 - the access key some lights give when you press their button (Hue bridge, Nanoleaf).
 
-This data is **never sent** to the publisher or to any server. On Android, it is not backed up to the cloud: auto backup is turned off for the app. On iPhone, it can be part of your iPhone backup (iCloud or computer) if you turned it on. That backup is handled by Apple, and the publisher never has access to it. The data is deleted when you uninstall the app, or when you clear its data in Android settings.
+This data is **never sent** to the publisher or to any server. On Android, if your phone's backup is on, Google keeps a copy in your Google account (your lights, rooms, scenes, schedules and access keys), to put it back on your next phone. You can turn it off or erase it in Android settings. That backup is handled by Google, and the publisher never has access to it. On iPhone, it can be part of your iPhone backup (iCloud or computer) if you turned it on. That backup is handled by Apple, and the publisher never has access to it. The data on the phone is deleted when you uninstall the app, or when you clear its data in Android settings.
 
 ## 2. Bluetooth
 
@@ -38,7 +40,7 @@ To recognize Wi-Fi lights, the app sends short discovery messages **on your loca
 
 ## 4. Putting a new light on your Wi-Fi (Android)
 
-A new Wi-Fi light creates its own small network. To find it, the app looks at the Wi-Fi networks around you. Android requires the location permission for this, even on recent versions. The app asks for it only at that moment and **never reads your location**.
+A new Wi-Fi light creates its own small network. To find it, the app looks at the Wi-Fi networks around you. Android requires the location permission for this, even on recent versions. The app asks for it only at that moment and, for this, **doesn't read your location**.
 
 You then give the name and password of your Wi-Fi. You can type them, scan your router's QR code, or pick an image of that QR code. The app sends them **only to the light**, over its small network, and doesn't save them. In the Google Play version, QR scanning goes through Google's scanner, which gives the app only the text of the code. The app receives neither the camera image nor your other photos. In the libre version (F-Droid), the scanner is built into the app and the image stays on your phone.
 
@@ -68,7 +70,7 @@ In the Google Play version, the app may suggest leaving a review, at most 3 time
 
 ## 9. Permissions
 
-- **Android**: the app asks for Bluetooth, to find and control lights. It also asks for location, only to see the networks of new Wi-Fi lights (and for Bluetooth on Android 11 and older), and never uses it to locate you. It also uses Wi-Fi state, local network messages, network access, the IR blaster and vibration (touch feedback).
+- **Android**: the app asks for Bluetooth, to find and control lights. It also asks for location, only to see the networks of new Wi-Fi lights (and for Bluetooth on Android 11 and older), without using it to locate you. If you set a schedule at sunrise or sunset, it reads your approximate location **once**, to work out when the sun sets where you live; that location stays on your phone. It also uses Wi-Fi state, local network messages, network access, the IR blaster and vibration (touch feedback).
 - **iPhone**: the app asks for Bluetooth and local network access, to find and control your lights.
 
 It doesn't access your contacts, microphone, files or photos (except the QR code image you pick yourself).
@@ -87,7 +89,7 @@ The app is meant for people aged 13 and over. It collects no data, and therefore
 
 ## 12. Your rights
 
-Since the data stays on your phone, you control it directly. To erase it, you can delete a light or a room (long press), uninstall the app or clear its data.
+Since the data stays on your phone, you control it directly. To erase it, you can delete a light or a room (long press), uninstall the app or clear its data. The copy kept by Google can be erased in Android's backup settings.
 
 Under the GDPR, you have the right to access, rectify, erase, object and restrict processing. For any question: **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. You can also lodge a complaint with the French data protection authority, the **CNIL** ([cnil.fr](https://www.cnil.fr/en/)).
 
