@@ -10,11 +10,11 @@ autre_langue_nom: Français
 
 # Tivicast Privacy Policy
 
-<p class="maj">Last updated: December 16, 2026</p>
+<p class="maj">Last updated: December 22, 2026</p>
 
-Tivicast (formerly Universal TV Cast) is an app for Android and iPhone published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, reachable at **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. This page explains what data the app uses, why, and how you control it.
+Tivicast (formerly Universal TV Cast) is an app for Android and iPhone, with a companion program for computers (Tivicast for PC, see section 11), published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, reachable at **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. This page explains what data the app uses, why, and how you control it.
 
-**In short:** no account, no ads, no analytics, and no publisher server: nothing is sent to the publisher. The app talks directly to your TV over your Wi-Fi, and to a few public services to find posters, subtitles, channels, radio stations and photos, without ever telling them who you are.
+**In short:** no account, no ads, no analytics, and no publisher server: nothing is sent to the publisher, neither from your phone nor from your computer. The app talks directly to your TV over your Wi-Fi, and to a few public services to find posters, subtitles, channels, radio stations and photos, without ever telling them who you are.
 
 ## 1. What stays on your phone
 
@@ -97,16 +97,51 @@ On iPhone, the app does fewer things than on Android and follows the same princi
 - **Rate the app** goes through the App Store (Apple); **Report a problem** opens your e-mail app, as on Android.
 - **Crash reports**: if you agreed to share analytics with app developers in your iPhone settings, Apple may send the publisher **anonymous** crash reports, used only to fix bugs.
 
-## 11. Children
+## 11. Computer program (Tivicast for PC)
+
+Tivicast for PC is a free and open-source program (GPL-3.0 license) for Windows, macOS and Linux. It shares your computer's movies with your phones, plays them on a TV or on the computer, and brings in your channels, subscriptions and network drives. Its code is public: [github.com/guillaumerollando/tivicast-desktop](https://github.com/guillaumerollando/tivicast-desktop). Same principles as the app: **no account, no ads, no analytics, no crash reports sent, no publisher server.**
+
+**What stays on your computer**, in the program's data folder (the "Tivicast" folder in your account's application data): the folders you chose to share and the list of their videos; the linked phones and their keys; your playback history (per profile); your profiles, favorites, settings and channel choices; the details, posters and images kept so it works offline; the channels, subscriptions and network folders received from your phones or added on the computer; the favorites and cookies of the sites opened in the program's browser; a technical log (`journal.txt`). Subscription addresses and network folder passwords are kept in files that only your user account can read; they are not encrypted: access to your session is what protects them. They never appear in the log. Channels and sources received from a phone are deleted when you remove that phone. None of this is sent to the publisher; everything goes away if you delete that folder.
+
+**Your local network:** the program shares only the folders you chose, **read-only**, and only with the phones you linked yourself (QR code or typed code). Commands go over an encrypted connection; the video goes over plain HTTP on your home network (many TVs refuse anything else), through a random link that gives a single file and expires after 12 hours. The program announces itself on the local network (mDNS) so your phones can find it, looks for your TVs (DLNA/UPnP, Google Cast) and connects directly to your network drives (SMB) with the login you entered. These exchanges stay on your local network. Nothing is opened on the network before your first shared folder or your first linked phone. The window talks to the program through a channel local to your account, never over the network.
+
+**Online services**, queried directly by the program, without ever telling them who you are (they see your IP address, as with any connection):
+
+| Service | When | What is sent |
+|---|---|---|
+| TMDB | Posters, summaries, episodes, age ratings of titles (if there is a child profile); catalogs of the free sources (Arte, Plex, ARD, ZDF) | The title guessed from the file name, the year, the language and the country; **never the video or the file's path** |
+| Cinemeta and Kitsu (Stremio), OpenSubtitles (via Stremio) | Subtitles, when you send a video without subtitles in your language to the TV | The guessed title, then the movie or episode ID, **the file name (without its folder) and its size**, to find subtitles that match your version |
+| TheIntroDB, Kitsu, AniSkip | Skipping an episode's opening and credits | The episode ID, or an anime's title and the episode's length |
+| Your IPTV provider, the sites of your channel lists | Your channels, their logos and their TV guide | Your subscription login, to your provider only |
+| Free channel list published by the publisher on GitHub Pages, epgshare01 | If you add the free channels; TV guide as a last resort | Your country or language (in the list's address); GitHub hosts the list and the publisher receives nothing from these requests |
+| Internet Archive, PeerTube (Blender Studio), and the sites you open | Free movies; site pages | Your search, or the requested page |
+| Wikimedia Commons, Radio Browser, the chosen online radio stations, Radio France | Ambiance mode (photos, radio, current song on FIP and France Musique) | The chosen theme, music style or station |
+| GitHub (FFmpeg-Builds) | Only if your system has nothing to build the Ambiance video, and **after you agree**: download of FFmpeg, checked against its fingerprint | Nothing but the request for the file |
+
+**Turning requests off:** with *Settings › Posters and summaries* turned off, the program no longer asks anything from TMDB, nor from the subtitle and credit-skipping services; it only uses what your files contain. Channels, subscriptions, sites and radio stations are only contacted if you use them.
+
+**The program's browser** works like the app's (section 3): each site opens in its own window, sites see your IP address and set their cookies (kept on your computer), search goes through DuckDuckGo, and the site has no access to the rest of the program. When you send a video from a site, the program passes to that site, to play it, the same information a browser would (page address, that site's cookies).
+
+**Your photos and music** for the album and Ambiance mode: the program only sees the files you pick yourself in your system's file picker, and sends them only to your TV.
+
+**Supporter pack:** the program sells nothing. It only learns from a linked phone that the pack was bought (see section 5); it forgets it when no linked phone has it anymore.
+
+**Report a problem** prepares an e-mail in your mail app, with the program's version, the system, the language, the state of sharing and of the firewall, the number of folders, videos and phones, and where the log is; "Report this site" adds the page's address and what the browser found there. Nothing is sent until you send the e-mail yourself; you decide whether to attach the log.
+
+**Installation:** the program is downloaded from the releases published on GitHub, which sees your IP address like any site. It does not ask for administrator rights. On Windows, the firewall may ask you to allow sharing on the local network.
+
+**Legal bases:** the same as for the app (section 9): the operation you asked for (performance of the contract), and your request for the problem-report e-mail.
+
+## 12. Children
 
 Tivicast is intended for people aged 13 and over. It is not directed at children under 13 and does not knowingly collect their data.
 
-## 12. Your rights
+## 13. Your rights
 
-Since the app's data stays on your phone, you control it directly: *Settings › Clear playback history*, clear the app's data, or uninstall it. The publisher holds no data about you, apart from the e-mails you send.
+Since the app's data stays on your phone (and the program's on your computer), you control it directly: *Settings › Clear playback history*, clear the app's data, or uninstall it; on the computer, remove a phone or delete the program's data folder. The publisher holds no data about you, apart from the e-mails you send.
 
 Under the GDPR, you have the right of access, rectification, erasure, objection and restriction. For any question: **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. You can also lodge a complaint with the French data protection authority, the **CNIL** ([cnil.fr](https://www.cnil.fr/en/home)), or your local authority.
 
-## 13. Changes
+## 14. Changes
 
 This policy may change with the app (new feature, new service). The date at the top shows the latest version.

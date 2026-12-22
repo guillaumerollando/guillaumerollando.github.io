@@ -10,13 +10,13 @@ autre_langue_nom: Français
 
 # Tivicast Terms of Use
 
-<p class="maj">Last updated: December 16, 2026</p>
+<p class="maj">Last updated: December 22, 2026</p>
 
-These terms apply to the **Tivicast** (formerly Universal TV Cast) app, published by **{{ site.editeur }}** ({{ site.pays }}; [{{ site.contact }}](mailto:{{ site.contact }})). By installing the app, you accept them.
+These terms apply to the **Tivicast** (formerly Universal TV Cast) app and to the computer program **Tivicast for PC** (Windows, macOS, Linux), published by **{{ site.editeur }}** ({{ site.pays }}; [{{ site.contact }}](mailto:{{ site.contact }})). By installing the app or the program, you accept them.
 
 ## 1. The app
 
-Tivicast is free and ad-free. It sends to your TV what **you** choose: your files, those on your network, the videos of the sites you visit, your channel lists. It works with DLNA TVs and, in the Google Play version, Google Cast; it cannot guarantee playback on every TV or of every format.
+Tivicast is free and ad-free. It sends to your TV what **you** choose: your files, those on your network, the videos of the sites you visit, your channel lists. It works with DLNA TVs and, in the Google Play version, Google Cast; it cannot guarantee playback on every TV or of every format. Tivicast for PC, also free, shares the folders you choose, read-only, with the phones you linked, and plays movies on the computer or on a TV on the same network.
 
 ## 2. No content provided
 
@@ -26,7 +26,7 @@ The app is **independent**: it is not affiliated with or endorsed by TV manufact
 
 ## 3. Supporter pack
 
-- It is an optional **one-time purchase**, with no subscription. It unlocks customizing Ambiance mode (your photos, your radio or music, your visualizers, your saved ambiances) and style touches, and helps the studio keep going. Ambiance mode itself, with its ready-made ideas, stays free.
+- It is an optional **one-time purchase**, with no subscription. It unlocks customizing Ambiance mode (your photos, your radio or music, your visualizers, your saved ambiances) and style touches, and helps the studio keep going. Ambiance mode itself, with its ready-made ideas, stays free. Tivicast for PC sells nothing: it unlocks the same benefits as long as a linked phone has the pack.
 - It is tied to your **Google Play account**: the app finds it again on its own after a reinstall or on a new phone with the same account.
 - Payment and any refunds are handled by Google Play, under its [refund policy](https://support.google.com/googleplay/answer/2479637).
 - Under EU law, by starting the purchase you ask for the benefit to apply immediately and acknowledge that you lose your 14-day right of withdrawal once the purchase is made.
@@ -41,7 +41,7 @@ Some features rely on third-party services (posters, subtitles, channel lists, r
 
 ## 6. Availability and warranty
 
-The app is provided as is. The publisher does its best to fix bugs and maintain it, but does not guarantee it will work without interruption, with every TV or on every device. Your data is stored on your phone: it is lost if you uninstall the app or clear its data without a backup. Nothing in these terms limits your statutory rights as a consumer.
+The app is provided as is. The publisher does its best to fix bugs and maintain it, but does not guarantee it will work without interruption, with every TV or on every device. Your data is stored on your phone (and, for the program, on your computer): it is lost if you uninstall the app or clear its data without a backup. Nothing in these terms limits your statutory rights as a consumer.
 
 ## 7. Personal data
 

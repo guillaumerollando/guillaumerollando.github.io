@@ -10,11 +10,11 @@ autre_langue_nom: English
 
 # Politique de confidentialité de Tivicast
 
-<p class="maj">Dernière mise à jour : 16 décembre 2026</p>
+<p class="maj">Dernière mise à jour : 22 décembre 2026</p>
 
-Tivicast (anciennement Universal TV Cast) est une appli pour Android et iPhone éditée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Cette page explique quelles données l'appli utilise, pourquoi, et comment les contrôler.
+Tivicast (anciennement Universal TV Cast) est une appli pour Android et iPhone, accompagnée d'un programme pour ordinateur (Tivicast pour PC, voir section 11), éditée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Cette page explique quelles données l'appli utilise, pourquoi, et comment les contrôler.
 
-**En résumé :** pas de compte, pas de publicité, pas de mesure d'audience, et aucun serveur de l'éditeur : rien n'est envoyé à l'éditeur. L'appli parle directement à ta télé sur ton Wi-Fi, et à quelques services publics pour trouver des affiches, des sous-titres, des chaînes, des radios et des photos, sans jamais leur dire qui tu es.
+**En résumé :** pas de compte, pas de publicité, pas de mesure d'audience, et aucun serveur de l'éditeur : rien n'est envoyé à l'éditeur, ni depuis le téléphone, ni depuis l'ordinateur. L'appli parle directement à ta télé sur ton Wi-Fi, et à quelques services publics pour trouver des affiches, des sous-titres, des chaînes, des radios et des photos, sans jamais leur dire qui tu es.
 
 ## 1. Ce qui reste sur ton téléphone
 
@@ -97,16 +97,51 @@ Sur iPhone, l'appli fait moins de choses que sur Android, et suit les mêmes pri
 - **Noter l'appli** passe par l'App Store (Apple) ; **signaler un problème** ouvre ton appli de mail, comme sur Android.
 - **Rapports de plantage** : si tu as accepté de partager les données d'analyse avec les développeurs dans les réglages de l'iPhone, Apple peut transmettre à l'éditeur des rapports de plantage **anonymes**, utilisés seulement pour corriger les bugs.
 
-## 11. Enfants
+## 11. Programme pour ordinateur (Tivicast pour PC)
+
+Tivicast pour PC est un programme gratuit et libre (licence GPL-3.0) pour Windows, macOS et Linux. Il partage les films de ton ordinateur avec tes téléphones, les lit sur une télé ou sur l'ordinateur, et reprend tes chaînes, abonnements et disques réseau. Son code est public : [github.com/guillaumerollando/tivicast-desktop](https://github.com/guillaumerollando/tivicast-desktop). Mêmes principes que l'appli : **pas de compte, pas de publicité, pas de mesure d'audience, pas de rapport de plantage envoyé, aucun serveur de l'éditeur.**
+
+**Ce qui reste sur ton ordinateur**, dans le dossier de données du programme (dossier « Tivicast » des données d'application de ton compte) : les dossiers que tu as choisis de partager et la liste de leurs vidéos ; les téléphones reliés et leurs clés ; l'historique de lecture (par profil) ; tes profils, favoris, réglages et choix sur les chaînes ; les fiches, affiches et images gardées pour marcher sans Internet ; les chaînes, abonnements et dossiers réseau reçus des téléphones ou ajoutés sur l'ordinateur ; les favoris et les cookies des sites ouverts dans le navigateur du programme ; un journal technique (`journal.txt`). Les adresses d'abonnement et les mots de passe des dossiers réseau sont dans des fichiers que seul ton compte d'utilisateur peut lire ; ils ne sont pas chiffrés : c'est l'accès à ta session qui les protège. Ils n'apparaissent jamais dans le journal. Les chaînes et sources reçues d'un téléphone sont effacées quand tu retires ce téléphone. Rien de tout cela n'est envoyé à l'éditeur ; tout disparaît si tu supprimes ce dossier.
+
+**Ton réseau local :** le programme ne partage que les dossiers que tu as choisis, **en lecture seule**, et seulement avec les téléphones que tu as reliés toi-même (QR code ou code à taper). Les commandes passent par une connexion chiffrée ; la vidéo passe en HTTP simple sur le réseau de la maison (beaucoup de télés refusent autre chose), par un lien au hasard qui ne donne qu'un fichier et expire au bout de 12 h. Le programme s'annonce sur le réseau local (mDNS) pour que tes téléphones le trouvent, cherche tes télés (DLNA/UPnP, Google Cast) et se connecte directement à tes disques réseau (SMB) avec l'identifiant saisi. Ces échanges restent sur ton réseau local. Rien n'est ouvert sur le réseau avant ton premier dossier partagé ou ton premier téléphone relié. La fenêtre parle au programme par un canal local à ton compte, jamais par le réseau.
+
+**Services en ligne**, interrogés directement par le programme, sans jamais dire qui tu es (ils voient ton adresse IP, comme pour toute connexion) :
+
+| Service | Quand | Ce qui est envoyé |
+|---|---|---|
+| TMDB | Affiches, résumés, épisodes, âge conseillé des titres (s'il y a un profil enfant) ; catalogues des sources gratuites (Arte, Plex, ARD, ZDF) | Le titre deviné d'après le nom du fichier, l'année, la langue et le pays ; **jamais la vidéo ni le chemin du fichier** |
+| Cinemeta et Kitsu (Stremio), OpenSubtitles (via Stremio) | Sous-titres, quand tu envoies une vidéo sans sous-titres dans ta langue sur la télé | Le titre deviné, puis l'identifiant du film ou de l'épisode, **le nom du fichier (sans son dossier) et sa taille**, pour trouver des sous-titres qui collent à ta version |
+| TheIntroDB, Kitsu, AniSkip | Passer les génériques d'un épisode | L'identifiant de l'épisode, ou le titre d'un animé et la durée de l'épisode |
+| Ton fournisseur IPTV, les sites de tes listes de chaînes | Tes chaînes, leurs logos et leur guide des programmes | Tes identifiants d'abonnement, à ton fournisseur seulement |
+| Liste de chaînes gratuites publiée par l'éditeur sur GitHub Pages, epgshare01 | Si tu ajoutes les chaînes gratuites ; guide des programmes en dernier recours | Ton pays ou ta langue (dans l'adresse de la liste) ; GitHub héberge la liste et l'éditeur ne reçoit rien de ces demandes |
+| Internet Archive, PeerTube (Blender Studio), et les sites que tu ouvres | Films libres ; pages des sites | Ta recherche, ou la page demandée |
+| Wikimedia Commons, Radio Browser, les radios en ligne choisies, Radio France | Mode Ambiance (photos, radios, titre du morceau sur FIP et France Musique) | Le thème, le style de musique ou la radio choisie |
+| GitHub (FFmpeg-Builds) | Seulement si ton système n'a pas de quoi fabriquer la vidéo de l'Ambiance, et **après ton accord** : téléchargement de FFmpeg, vérifié par son empreinte | Rien d'autre que la demande du fichier |
+
+**Couper les demandes :** *Réglages › Affiches et résumés* désactivé, le programme ne demande plus rien à TMDB, ni aux services de sous-titres et de génériques ; il garde seulement ce que contiennent tes fichiers. Les chaînes, abonnements, sites et radios ne sont contactés que si tu les utilises.
+
+**Le navigateur du programme** fonctionne comme celui de l'appli (section 3) : chaque site s'ouvre dans une fenêtre à part, les sites voient ton adresse IP et posent leurs cookies (gardés sur ton ordinateur), la recherche passe par DuckDuckGo, et le site n'a pas accès au reste du programme. Quand tu envoies une vidéo d'un site, le programme transmet à ce site, pour la lire, les mêmes informations qu'un navigateur (adresse de la page, cookies de ce site).
+
+**Tes photos, ta musique** pour l'album et le mode Ambiance : le programme ne voit que les fichiers que tu choisis toi-même dans la fenêtre de choix de ton système, et les envoie seulement à ta télé.
+
+**Pack soutien :** le programme ne vend rien. Il apprend seulement d'un téléphone relié que le pack a été acheté (voir section 5) ; il l'oublie quand plus aucun téléphone relié ne l'a.
+
+**Signaler un problème** prépare un e-mail dans ton application de mail, avec la version du programme, le système, la langue, l'état du partage et du pare-feu, le nombre de dossiers, de vidéos et de téléphones, et l'emplacement du journal ; « Signaler ce site » y ajoute l'adresse de la page et ce que le navigateur y a trouvé. Rien ne part tant que tu n'as pas envoyé l'e-mail ; c'est toi qui décides d'y joindre le journal.
+
+**Installation :** le programme se télécharge depuis les versions publiées sur GitHub, qui voit ton adresse IP comme tout site. Il ne demande pas de droits d'administrateur. Sous Windows, le pare-feu peut te demander d'autoriser le partage sur le réseau local.
+
+**Bases légales :** les mêmes que pour l'appli (section 9) : le fonctionnement que tu as demandé (exécution du contrat), et ta demande pour l'e-mail de signalement.
+
+## 12. Enfants
 
 Tivicast s'adresse aux personnes de 13 ans et plus. Elle ne s'adresse pas aux enfants de moins de 13 ans et ne collecte pas sciemment leurs données.
 
-## 12. Tes droits
+## 13. Tes droits
 
-Comme les données de l'appli restent sur ton téléphone, tu en as le contrôle direct : *Réglages › Effacer l'historique de lecture*, ou effacer les données de l'appli, ou la désinstaller. L'éditeur ne détient aucune donnée sur toi, hormis les e-mails que tu lui envoies.
+Comme les données de l'appli restent sur ton téléphone (et celles du programme sur ton ordinateur), tu en as le contrôle direct : *Réglages › Effacer l'historique de lecture*, ou effacer les données de l'appli, ou la désinstaller ; sur l'ordinateur, retirer un téléphone ou supprimer le dossier de données du programme. L'éditeur ne détient aucune donnée sur toi, hormis les e-mails que tu lui envoies.
 
 Conformément au RGPD, tu disposes d'un droit d'accès, de rectification, d'effacement, d'opposition et de limitation. Pour toute question : **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Tu peux aussi adresser une réclamation à la **CNIL** ([cnil.fr](https://www.cnil.fr/fr/plaintes)).
 
-## 13. Modifications
+## 14. Modifications
 
 Cette politique peut évoluer avec l'appli (nouvelle fonction, nouveau service). La date en haut de page indique la dernière version.
