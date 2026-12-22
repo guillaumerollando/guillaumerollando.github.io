@@ -116,6 +116,7 @@ Tivicast pour PC est un programme gratuit et libre (licence GPL-3.0) pour Window
 | Liste de chaînes gratuites publiée par l'éditeur sur GitHub Pages, epgshare01 | Si tu ajoutes les chaînes gratuites ; guide des programmes en dernier recours | Ton pays ou ta langue (dans l'adresse de la liste) ; GitHub héberge la liste et l'éditeur ne reçoit rien de ces demandes |
 | Internet Archive, PeerTube (Blender Studio), et les sites que tu ouvres | Films libres ; pages des sites | Ta recherche, ou la page demandée |
 | Wikimedia Commons, Radio Browser, les radios en ligne choisies, Radio France | Mode Ambiance (photos, radios, titre du morceau sur FIP et France Musique) | Le thème, le style de musique ou la radio choisie |
+| GitHub (dernière version publiée) | Au plus une fois par jour, pour te prévenir qu'une nouvelle version existe ; rien n'est téléchargé, « Télécharger » ouvre seulement la page du programme sur rollandostudio.com | Le nom et le numéro de version du programme |
 | GitHub (FFmpeg-Builds) | Seulement si ton système n'a pas de quoi fabriquer la vidéo de l'Ambiance, et **après ton accord** : téléchargement de FFmpeg, vérifié par son empreinte | Rien d'autre que la demande du fichier |
 
 **Couper les demandes :** *Réglages › Affiches et résumés* désactivé, le programme ne demande plus rien à TMDB, ni aux services de sous-titres et de génériques ; il garde seulement ce que contiennent tes fichiers. Les chaînes, abonnements, sites et radios ne sont contactés que si tu les utilises.
