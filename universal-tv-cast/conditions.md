@@ -10,13 +10,13 @@ autre_langue_nom: English
 
 # Conditions d'utilisation de Tivicast
 
-<p class="maj">Dernière mise à jour : 22 décembre 2026</p>
+<p class="maj">Dernière mise à jour : 26 décembre 2026</p>
 
 Ces conditions s'appliquent à l'appli **Tivicast** (anciennement Universal TV Cast) et au programme pour ordinateur **Tivicast pour PC** (Windows, macOS, Linux), édités par **{{ site.editeur }}** ({{ site.pays }} ; [{{ site.contact }}](mailto:{{ site.contact }})). En installant l'appli ou le programme, tu les acceptes.
 
 ## 1. L'appli
 
-Tivicast est gratuite et sans publicité. Elle envoie sur ta télé ce que **tu** choisis : tes fichiers, ceux de ton réseau, les vidéos des sites que tu visites, tes listes de chaînes. Elle fonctionne avec les télés compatibles DLNA et, dans la version Google Play, Google Cast ; elle ne peut pas garantir la lecture sur toutes les télés ni de tous les formats. Tivicast pour PC, gratuit lui aussi, partage en lecture seule les dossiers que tu choisis avec les téléphones que tu as reliés, et lit les films sur l'ordinateur ou sur une télé du même réseau.
+Tivicast est gratuite et sans publicité. Elle envoie sur ta télé ce que **tu** choisis : tes fichiers, ceux de ton réseau, les vidéos des sites que tu visites, tes listes de chaînes. Elle fonctionne avec les télés compatibles DLNA et, dans les versions Google Play et iPhone, Google Cast ; elle ne peut pas garantir la lecture sur toutes les télés ni de tous les formats. Tivicast pour PC, gratuit lui aussi, partage en lecture seule les dossiers que tu choisis avec les téléphones que tu as reliés, et lit les films sur l'ordinateur ou sur une télé du même réseau.
 
 ## 2. Aucun contenu fourni
 
@@ -27,8 +27,8 @@ L'appli est **indépendante** : elle n'est ni affiliée, ni approuvée par les f
 ## 3. Pack soutien
 
 - C'est un **achat unique**, facultatif, sans abonnement. Il ouvre la personnalisation du mode Ambiance (tes photos, ta radio ou ta musique, tes visualiseurs, tes ambiances gardées) et des touches de style, et aide le studio à continuer. Le mode Ambiance lui-même, avec ses idées toutes faites, reste gratuit. Tivicast pour PC ne vend rien : il ouvre les mêmes avantages tant qu'un téléphone relié a le pack.
-- Il est lié à ton **compte Google Play** : l'appli le retrouve toute seule après une réinstallation ou sur un nouveau téléphone avec le même compte.
-- Le paiement et les éventuels remboursements sont gérés par Google Play, selon ses [conditions de remboursement](https://support.google.com/googleplay/answer/2479637?hl=fr).
+- Il est lié à ton **compte Google Play** (Android) ou à ton **compte Apple** (iPhone) : l'appli le retrouve après une réinstallation ou sur un nouveau téléphone avec le même compte. Il ne passe pas d'Android à l'iPhone, ni l'inverse.
+- Le paiement et les éventuels remboursements sont gérés par le magasin où tu l'as acheté : Google Play, selon ses [conditions de remboursement](https://support.google.com/googleplay/answer/2479637?hl=fr), ou l'App Store, selon [celles d'Apple](https://support.apple.com/fr-fr/118223).
 - Conformément au droit européen, en lançant l'achat, tu demandes que l'avantage s'applique immédiatement et tu reconnais perdre ton droit de rétractation de 14 jours une fois l'achat effectué.
 
 ## 4. Utilisation

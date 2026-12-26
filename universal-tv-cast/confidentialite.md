@@ -10,7 +10,7 @@ autre_langue_nom: English
 
 # Politique de confidentialité de Tivicast
 
-<p class="maj">Dernière mise à jour : 22 décembre 2026</p>
+<p class="maj">Dernière mise à jour : 26 décembre 2026</p>
 
 Tivicast (anciennement Universal TV Cast) est une appli pour Android et iPhone, accompagnée d'un programme pour ordinateur (Tivicast pour PC, voir section 11), éditée par **{{ site.editeur }}** ({{ site.pays }}). Le responsable du traitement des données est **{{ site.editeur }}**, joignable à l'adresse **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. Cette page explique quelles données l'appli utilise, pourquoi, et comment les contrôler.
 
@@ -34,9 +34,9 @@ Ces données ne sont **jamais envoyées** à l'éditeur. Elles sont supprimées 
 
 ## 2. Ton réseau local
 
-Pour trouver tes télés, l'appli les cherche **sur ton réseau Wi-Fi local** (protocoles DLNA/UPnP et, dans la version Google Play, Google Cast). Pour envoyer une vidéo, ton téléphone la sert lui-même à la télé sur ce réseau local. Pour lire les films de ton ordinateur ou de ton disque réseau (NAS), l'appli s'y connecte directement, avec l'identifiant que tu as saisi. Ces échanges restent sur ton réseau local.
+Pour trouver tes télés, l'appli les cherche **sur ton réseau Wi-Fi local** (protocoles DLNA/UPnP et, dans les versions Google Play et iPhone, Google Cast). Pour envoyer une vidéo, ton téléphone la sert lui-même à la télé sur ce réseau local. Pour lire les films de ton ordinateur ou de ton disque réseau (NAS), l'appli s'y connecte directement, avec l'identifiant que tu as saisi. Ces échanges restent sur ton réseau local.
 
-**Google Cast** (version Google Play seulement) : pour piloter les télés et appareils Google Cast, l'appli utilise la bibliothèque Google Cast de Google, qui peut échanger des informations techniques avec Google selon ses propres règles ([règles de confidentialité de Google](https://policies.google.com/privacy?hl=fr)).
+**Google Cast** (versions Google Play et iPhone) : pour piloter les télés et appareils Google Cast, l'appli utilise la bibliothèque Google Cast de Google, qui peut échanger des informations techniques avec Google selon ses propres règles ([règles de confidentialité de Google](https://policies.google.com/privacy?hl=fr)).
 
 ## 3. Le navigateur intégré
 
@@ -61,7 +61,7 @@ Pour certaines fonctions, l'appli interroge directement des services publics. El
 
 ## 5. Pack soutien
 
-L'appli est gratuite et sans publicité. Le pack soutien, facultatif, est un achat unique géré par **Google Play**. L'éditeur ne voit jamais tes informations de paiement : Google confirme seulement à l'appli que l'achat a été fait, et l'appli le retrouve toute seule auprès de Google Play après une réinstallation.
+L'appli est gratuite et sans publicité. Le pack soutien, facultatif, est un achat unique géré par **Google Play** sur Android et par l'**App Store** (Apple) sur iPhone. L'éditeur ne voit jamais tes informations de paiement : Google ou Apple confirme seulement à l'appli que l'achat a été fait, et l'appli le retrouve auprès du même magasin après une réinstallation.
 
 ## 6. Noter l'appli, signaler un problème
 
@@ -87,13 +87,13 @@ L'appli demande : l'accès à Internet, à l'état du réseau et du Wi-Fi, et la
 
 ## 10. Version iPhone
 
-Sur iPhone, l'appli fait moins de choses que sur Android, et suit les mêmes principes : pas de compte, pas de pub, pas de mesure d'audience, aucun serveur de l'éditeur. Ce qui change par rapport aux sections ci-dessus :
+Sur iPhone, l'appli fait presque tout ce qu'elle fait sur Android, et suit les mêmes principes : pas de compte, pas de pub, pas de mesure d'audience, aucun serveur de l'éditeur. Ce qui change par rapport aux sections ci-dessus :
 
-- **Ce qui reste sur ton iPhone** : ton historique (« Reprendre »), la télé choisie, les serveurs multimédias de ton réseau et tes réglages. Les données des sites visités (cookies) restent dans le navigateur intégré. Comme toutes les applis, ces données peuvent faire partie de la sauvegarde iCloud ou sur ordinateur de ton iPhone, si tu l'as activée.
+- **Ce qui reste sur ton iPhone** : les mêmes données que dans la section 1 (historique, favoris, chaînes, appareils du réseau, réglages, personnalisation). Les **mots de passe réseau** sont gardés dans le trousseau d'iOS, sur cet iPhone seulement. Les données des sites visités (cookies) restent dans le navigateur intégré. Comme pour toutes les applis, le reste peut faire partie de la sauvegarde iCloud ou sur ordinateur de ton iPhone, si tu l'as activée.
 - **Réseau local** : iOS te demande l'autorisation d'accéder au réseau local, pour trouver tes télés (DLNA/UPnP et Google Cast) et tes serveurs multimédias. Tu peux la retirer dans *Réglages › Confidentialité et sécurité › Réseau local*. La bibliothèque Google Cast de Google est incluse (voir section 2) : d'après ce que Google déclare, elle collecte un identifiant de l'appareil, des données d'utilisation et de diagnostic, **non liés à ton identité et jamais utilisés pour te pister**, pour faire marcher Google Cast et l'améliorer.
-- **Services en ligne** : seulement les sites que tu ouvres dans le navigateur (recherche par DuckDuckGo), et les affiches et vidéos des films libres (Wikimedia Commons, Internet Archive, Blender). Pas de TMDB, de sous-titres en ligne, de chaînes ni de radios sur iPhone pour l'instant.
+- **Services en ligne** : ceux du tableau de la section 4 (affiches et fiches, sous-titres, génériques, chaînes et guide, films libres, photos et radios de l'Ambiance), avec les mêmes limites : jamais ton nom, ton compte ou tes fichiers. La liste des chaînes gratuites peut aussi venir d'une page publiée par l'éditeur sur GitHub Pages ; GitHub voit alors ton adresse IP.
 - **Photos et vidéos** : lues seulement quand tu les choisis toi-même dans le sélecteur d'iOS ; l'appli n'a pas accès à toute ta photothèque.
-- **Pas d'achat** dans la version iPhone pour l'instant.
+- **Pack soutien** : l'achat passe par l'App Store (voir section 5).
 - **Noter l'appli** passe par l'App Store (Apple) ; **signaler un problème** ouvre ton appli de mail, comme sur Android.
 - **Rapports de plantage** : si tu as accepté de partager les données d'analyse avec les développeurs dans les réglages de l'iPhone, Apple peut transmettre à l'éditeur des rapports de plantage **anonymes**, utilisés seulement pour corriger les bugs.
 

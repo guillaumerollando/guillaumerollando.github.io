@@ -10,13 +10,13 @@ autre_langue_nom: Français
 
 # Tivicast Terms of Use
 
-<p class="maj">Last updated: December 22, 2026</p>
+<p class="maj">Last updated: December 26, 2026</p>
 
 These terms apply to the **Tivicast** (formerly Universal TV Cast) app and to the computer program **Tivicast for PC** (Windows, macOS, Linux), published by **{{ site.editeur }}** ({{ site.pays }}; [{{ site.contact }}](mailto:{{ site.contact }})). By installing the app or the program, you accept them.
 
 ## 1. The app
 
-Tivicast is free and ad-free. It sends to your TV what **you** choose: your files, those on your network, the videos of the sites you visit, your channel lists. It works with DLNA TVs and, in the Google Play version, Google Cast; it cannot guarantee playback on every TV or of every format. Tivicast for PC, also free, shares the folders you choose, read-only, with the phones you linked, and plays movies on the computer or on a TV on the same network.
+Tivicast is free and ad-free. It sends to your TV what **you** choose: your files, those on your network, the videos of the sites you visit, your channel lists. It works with DLNA TVs and, in the Google Play and iPhone versions, Google Cast; it cannot guarantee playback on every TV or of every format. Tivicast for PC, also free, shares the folders you choose, read-only, with the phones you linked, and plays movies on the computer or on a TV on the same network.
 
 ## 2. No content provided
 
@@ -27,8 +27,8 @@ The app is **independent**: it is not affiliated with or endorsed by TV manufact
 ## 3. Supporter pack
 
 - It is an optional **one-time purchase**, with no subscription. It unlocks customizing Ambiance mode (your photos, your radio or music, your visualizers, your saved ambiances) and style touches, and helps the studio keep going. Ambiance mode itself, with its ready-made ideas, stays free. Tivicast for PC sells nothing: it unlocks the same benefits as long as a linked phone has the pack.
-- It is tied to your **Google Play account**: the app finds it again on its own after a reinstall or on a new phone with the same account.
-- Payment and any refunds are handled by Google Play, under its [refund policy](https://support.google.com/googleplay/answer/2479637).
+- It is tied to your **Google Play account** (Android) or your **Apple Account** (iPhone): the app finds it again after a reinstall or on a new phone with the same account. It does not carry over between Android and iPhone.
+- Payment and any refunds are handled by the store where you bought it: Google Play, under its [refund policy](https://support.google.com/googleplay/answer/2479637), or the App Store, under [Apple's](https://support.apple.com/en-us/118223).
 - Under EU law, by starting the purchase you ask for the benefit to apply immediately and acknowledge that you lose your 14-day right of withdrawal once the purchase is made.
 
 ## 4. Use

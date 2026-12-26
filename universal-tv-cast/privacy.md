@@ -10,7 +10,7 @@ autre_langue_nom: Français
 
 # Tivicast Privacy Policy
 
-<p class="maj">Last updated: December 22, 2026</p>
+<p class="maj">Last updated: December 26, 2026</p>
 
 Tivicast (formerly Universal TV Cast) is an app for Android and iPhone, with a companion program for computers (Tivicast for PC, see section 11), published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, reachable at **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. This page explains what data the app uses, why, and how you control it.
 
@@ -34,9 +34,9 @@ This data is **never sent** to the publisher. It is deleted when you uninstall t
 
 ## 2. Your local network
 
-To find your TVs, the app looks for them **on your local Wi-Fi network** (DLNA/UPnP and, in the Google Play version, Google Cast). To send a video, your phone serves it to the TV itself over that local network. To play films from your computer or network drive (NAS), the app connects to it directly with the username you entered. These exchanges stay on your local network.
+To find your TVs, the app looks for them **on your local Wi-Fi network** (DLNA/UPnP and, in the Google Play and iPhone versions, Google Cast). To send a video, your phone serves it to the TV itself over that local network. To play films from your computer or network drive (NAS), the app connects to it directly with the username you entered. These exchanges stay on your local network.
 
-**Google Cast** (Google Play version only): to control Google Cast TVs and devices, the app uses Google's Google Cast library, which may exchange technical information with Google under its own rules ([Google Privacy Policy](https://policies.google.com/privacy)).
+**Google Cast** (Google Play and iPhone versions): to control Google Cast TVs and devices, the app uses Google's Google Cast library, which may exchange technical information with Google under its own rules ([Google Privacy Policy](https://policies.google.com/privacy)).
 
 ## 3. The built-in browser
 
@@ -61,7 +61,7 @@ For some features, the app queries public services directly. It sends them only 
 
 ## 5. Supporter pack
 
-The app is free and ad-free. The optional supporter pack is a one-time purchase handled by **Google Play**. The publisher never sees your payment details: Google only confirms the purchase to the app, and the app finds it again on its own from Google Play after a reinstall.
+The app is free and ad-free. The optional supporter pack is a one-time purchase handled by **Google Play** on Android and by the **App Store** (Apple) on iPhone. The publisher never sees your payment details: Google or Apple only confirms the purchase to the app, and the app finds it again from the same store after a reinstall.
 
 ## 6. Rating the app, reporting a problem
 
@@ -87,13 +87,13 @@ The app asks for: Internet access, network and Wi-Fi state, and receiving local 
 
 ## 10. iPhone version
 
-On iPhone, the app does fewer things than on Android and follows the same principles: no account, no ads, no analytics, no publisher server. What differs from the sections above:
+On iPhone, the app does almost everything it does on Android and follows the same principles: no account, no ads, no analytics, no publisher server. What differs from the sections above:
 
-- **What stays on your iPhone**: your history ("Continue"), the chosen TV, the media servers on your network and your settings. Data from the sites you visit (cookies) stays in the built-in browser. Like any app's, this data may be part of your iPhone's iCloud or computer backup, if you turned it on.
+- **What stays on your iPhone**: the same data as in section 1 (history, favorites, channels, network devices, settings, personalization). **Network passwords** are kept in the iOS keychain, on this iPhone only. Data from the sites you visit (cookies) stays in the built-in browser. Like any app's, the rest may be part of your iPhone's iCloud or computer backup, if you turned it on.
 - **Local network**: iOS asks your permission to access the local network, to find your TVs (DLNA/UPnP and Google Cast) and media servers. You can withdraw it in *Settings › Privacy & Security › Local Network*. Google's Google Cast library is included (see section 2): according to Google, it collects a device identifier, usage and diagnostic data, **not linked to your identity and never used to track you**, to make Google Cast work and improve it.
-- **Online services**: only the sites you open in the browser (search through DuckDuckGo), and the posters and videos of the free films (Wikimedia Commons, Internet Archive, Blender). No TMDB, online subtitles, channels or radio stations on iPhone for now.
+- **Online services**: those in the table of section 4 (posters and details, subtitles, intros, channels and guide, free films, Ambiance photos and radio stations), with the same limits: never your name, your account or your files. The list of free channels may also come from a page published by the publisher on GitHub Pages; GitHub then sees your IP address.
 - **Photos and videos**: read only when you pick them yourself with the iOS picker; the app has no access to your whole photo library.
-- **No purchase** in the iPhone version for now.
+- **Supporter pack**: the purchase goes through the App Store (see section 5).
 - **Rate the app** goes through the App Store (Apple); **Report a problem** opens your e-mail app, as on Android.
 - **Crash reports**: if you agreed to share analytics with app developers in your iPhone settings, Apple may send the publisher **anonymous** crash reports, used only to fix bugs.
 
