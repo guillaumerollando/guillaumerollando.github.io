@@ -10,7 +10,7 @@ autre_langue_nom: Français
 
 # Brainathlon Terms of Use
 
-<p class="maj">Last updated: October 8, 2026</p>
+<p class="maj">Last updated: December 26, 2026</p>
 
 These terms apply to the game **Brainathlon**, published by **{{ site.editeur }}** ({{ site.pays }}; [{{ site.contact }}](mailto:{{ site.contact }})). By installing the game, you accept them.
 
@@ -36,7 +36,7 @@ Multiplayer games are played between phones on the same Wi-Fi network. Please ch
 
 ## 5. Availability and warranty
 
-The game is provided as is. The publisher does their best to fix bugs and maintain the game, but does not guarantee uninterrupted operation on every device. Your progress is saved only on your phone: it is lost if you uninstall the game or clear its data. Nothing in these terms limits the rights you have as a consumer under the law.
+The game is provided as is. The publisher does their best to fix bugs and maintain the game, but does not guarantee uninterrupted operation on every device. Your progress is saved on your phone (and in Android backup if turned on): it is lost if you uninstall the game or clear its data without a backup. Nothing in these terms limits the rights you have as a consumer under the law.
 
 ## 6. Personal data
 

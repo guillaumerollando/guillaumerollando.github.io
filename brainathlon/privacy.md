@@ -10,22 +10,24 @@ autre_langue_nom: Français
 
 # Brainathlon Privacy Policy
 
-<p class="maj">Last updated: October 8, 2026</p>
+<p class="maj">Last updated: December 26, 2026</p>
 
 Brainathlon is a puzzle game for Android published by **{{ site.editeur }}** ({{ site.pays }}). The data controller is **{{ site.editeur }}**, who can be reached at **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. This page explains what data the game uses, why, and how you can control it.
 
-**In short:** no account, no sign-up, no server. Your progress stays on your phone. After the first 3 free days, the game shows a few ads provided by Google AdMob, which uses data from your device according to your consent choice. You can remove ads with a one-time purchase.
+**In short:** no account, no sign-up, no server. Your progress stays on your phone (and in its Android backup, if turned on). After the first 3 free days, the game shows a few ads provided by Google AdMob, which uses data from your device according to your consent choice. You can remove ads with a one-time purchase.
 
 ## 1. What stays on your phone
 
-The game stores, **only on your device**:
+The game stores, **on your device**:
 
 - your progress (levels, medals, streaks, trophies, game statistics);
 - your settings (language, sound, vibration, daily reminder and its time);
 - the name you choose for multiplayer games (14 characters at most);
 - the date of first launch (to count the free days) and the status of your "no ads" purchase.
 
-This data is **never sent** to the publisher or to any server, and is not backed up to the cloud (Android's automatic backup is turned off for the game). It is deleted when you uninstall the game or clear its data in Android settings.
+This data is **never sent** to the publisher or to any publisher's server. If backup is turned on on your phone, **Android** keeps a copy in your Google account, to restore it when you reinstall the game or change phones. This is a Google service: the publisher has no access to it. You can turn it off in Android settings (*Google › Backup*).
+
+On the phone, this data is deleted when you uninstall the game or clear its data in Android settings. The copy kept by Google can be erased in Android's backup settings.
 
 ## 2. Multiplayer on the same Wi-Fi
 
@@ -33,7 +35,7 @@ Multiplayer games run **only over your local Wi-Fi network** (or a hotspot), nev
 
 ## 3. Daily reminder
 
-The reminder is off by default: the game offers it after your first event. If you turn it on, it is a **local notification** scheduled by your phone (at a time you choose, or computed by the game from the times you usually play, which are remembered on the device). Android asks for your permission before the first reminder. No data leaves the device, and reminders stop if you don't open the game for a week. You can turn it off at any time in *Profile › Settings* or in Android settings.
+The reminder is off by default: the game offers it after your first event. If you turn it on, it is a **local notification** scheduled by your phone (at a time you choose, or computed by the game from the times you usually play, which are remembered on the device). Android asks for your permission before the first reminder. The reminder sends no data, and reminders stop if you don't open the game for a week. You can turn it off at any time in *Profile › Settings* or in Android settings.
 
 ## 4. Advertising (Google AdMob)
 
@@ -78,7 +80,7 @@ Brainathlon is for people aged 13 and over. It is not directed at children under
 
 ## 10. Your rights
 
-Since the game's data stays on your phone, you control it directly: to erase it, uninstall the game or clear its data. For advertising data, you can withdraw consent in the game and manage your advertising ID in Android.
+Since the game's data stays on your phone, you control it directly: to erase it, uninstall the game or clear its data. The Android backup copy can be erased in Android settings. For advertising data, you can withdraw consent in the game and manage your advertising ID in Android.
 
 Under the GDPR, you have the right to access, rectify, erase, object to and restrict processing. For any question: **[{{ site.confidentialite }}](mailto:{{ site.confidentialite }})**. You may also lodge a complaint with the French data protection authority, the **CNIL** ([cnil.fr](https://www.cnil.fr/en/home)), or your local authority.
 

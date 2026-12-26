@@ -10,7 +10,7 @@ autre_langue_nom: English
 
 # Conditions d'utilisation de Brainathlon
 
-<p class="maj">Dernière mise à jour : 8 octobre 2026</p>
+<p class="maj">Dernière mise à jour : 26 décembre 2026</p>
 
 Ces conditions s'appliquent au jeu **Brainathlon**, édité par **{{ site.editeur }}** ({{ site.pays }} ; [{{ site.contact }}](mailto:{{ site.contact }})). En installant le jeu, tu les acceptes.
 
@@ -36,7 +36,7 @@ Les parties à plusieurs se jouent entre téléphones sur le même réseau Wi-Fi
 
 ## 5. Disponibilité et garantie
 
-Le jeu est fourni tel quel. L'éditeur fait de son mieux pour corriger les bugs et maintenir le jeu, mais ne garantit pas qu'il fonctionnera sans interruption sur tous les appareils. Ta progression est enregistrée uniquement sur ton téléphone : elle est perdue si tu désinstalles le jeu ou effaces ses données. Rien dans ces conditions ne limite les droits que la loi t'accorde en tant que consommateur.
+Le jeu est fourni tel quel. L'éditeur fait de son mieux pour corriger les bugs et maintenir le jeu, mais ne garantit pas qu'il fonctionnera sans interruption sur tous les appareils. Ta progression est enregistrée sur ton téléphone (et dans la sauvegarde d'Android si elle est activée) : elle est perdue si tu désinstalles le jeu ou effaces ses données sans sauvegarde. Rien dans ces conditions ne limite les droits que la loi t'accorde en tant que consommateur.
 
 ## 6. Données personnelles
 
